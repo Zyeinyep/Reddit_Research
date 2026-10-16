@@ -1,0 +1,1343 @@
+﻿post_id,subreddit,created_utc,title,selftext,permalink,matched_keywords,title_keywords,body_keywords
+1q3oekw,Scams,1767528524,OnlyFans Cosplay AI Bots Farm Scams.,"I wanted to warn everyone about a sophisticated ""Catfish/Bot Farm"" operation currently targeting anime and gaming subreddits to defraud users.
+
+A massive network of accounts is flooding subreddits with ""cosplay"" photos. These are not real women; they are AI-generated personas created to funnel users toward paid OnlyFans subscriptions or donation links to ""support their hobby.""
+
+I have run many of the top posts through Google’s SynthID (a tool that detects invisible watermarks in AI images). They are testing Positive for Gemini/Imagen generation.
+
+Almost all of these accounts are brand new (created within the last few months). Their profiles follow a specific script: begging for financial support for their ""cosplay hobby"" or aggressively linking to OnlyFans/Wishlists.  If you look closely, you will see the typical AI slop errors (6 fingers, hair melding into clothes, nonsensical backgrounds).  
+  
+This suggests a shared blocklist managed by a single bot farm agency, designed to insulate their posts from criticism.
+
+Mods instead of banning the bots, seems to be suppressing the debunkers. People comments are being manually. Several of these subreddits recently disabled the ability to post images in the comments. In the past, users would post screenshots pointing out the AI errors (6 fingers, melding hair) or screenshots of the SynthID positive results.
+
+By disabling images in comments, Mods have effectively removed the community's only tool to prove a post is fake.
+
+Real user comments warning about the scam are being manually removed even after receiving upvotes. If you see a ""cute cosplayer"" with a brand new account asking for money to support their hobby, run the image through an AI detector before you open your wallet. You are likely sending money to a bot farm.",https://www.reddit.com/r/Scams/comments/1q3oekw/onlyfans_cosplay_ai_bots_farm_scams/,"AI, Gemini, AI images, AI-generated",AI,"AI, Gemini, AI images, AI-generated"
+1uzhhef,Scams,1784335790,Google Gemini AI almost got me scammed,"I booked a flight with United Airlines, but I ended up not needing to travel anymore. I wanted to cancel my flight and get my money back, so I went to Google Gemini and asked how I could get a refund back to my bank account.
+Gemini gave me a text-based answer along with a phone number to call. I dialed the number, and someone answered almost immediately. I was honestly shocked by how quickly the call was answered.
+
+I explained my situation and told the representative that I wanted a refund. At first, he said my ticket was non-refundable. Then he told me that, as a one-time courtesy, they would refund the money back to my original payment method.
+
+I got excited and thanked him.
+
+Then he said there was a cancellation fee of $250.
+
+I told him, ""That's fine. Just deduct it from the amount of my ticket.""
+
+He replied, ""I can't do that. The cancellation fee has to be paid separately.""
+
+I checked my bank account and realized I only had $220 available. I told him I didn't have enough money and only have $220 So I’ll have to call back another time.
+
+He said, ""Hold on. Let me see what I can do.""
+
+I was on hold for about a minute. When he came back, he said, ""As a one-time gesture, I'll reduce the cancellation fee to $215."" I was happy that he was everything he can to help me get the refund so i agreed.
+
+Then I asked him, ""How long will it take for me to receive my refund?""
+
+He replied, ""Two to three months."" I asked that’s very long time to wait and he responded with that the fastest process to get an airline fare refund. I agreed because I thought I had no choice. So I gave him my credit card information, and he told me he would send me an email. He said I just needed to reply with the words ""I AGREE.""
+
+I didn't think much of it, so I said okay.
+
+When the email arrived, I opened it and immediately thought something was off. The email was unusually long, and one section listed a charge of $215 per passenger, but there was absolutely no mention of a cancellation fee anywhere.
+
+At that point, I went back to Google Gemini and explained everything that had happened.
+
+Gemini responded, ""This is a scam. Do not proceed.""
+
+I couldn't believe it.
+
+I replied, ""But you gave me this phone number to request the refund!
+Gemini apologized and again warned me not to continue.
+Thankfully, I stopped before sending the ""I AGREE"" email or completing anything else. I already cancelled that debt card and requested a new one. 
+
+So always be careful when asking AI for help as it can harm you then help you.",https://www.reddit.com/r/Scams/comments/1uzhhef/google_gemini_ai_almost_got_me_scammed/,"AI, Gemini","AI, Gemini","AI, Gemini"
+1u7407h,IdentityTheft,1781585959,"Why your data removal service keeps ""forgetting"" to protect you.","If you’ve ever paid for a legacy data removal service, you know the drill. You sign up, they send you a sleek dashboard showing 100+ ""requests sent,"" and you feel secure. Then, three months later, you google your name, and there it is again: your home address, phone number, and relative network sitting on a random whitepages clone.  
+You didn't get forgotten. You got hit by the limitations of a ""Digital Janitor"" architecture.  
+Here is the truth about why traditional privacy tools keep failing you, and why the industry has to shift from a defensive posture to an offensive defense grid.
+
+1. The Brittle Script Problem  
+Legacy privacy tools rely on automated, public-facing web scripts to submit opt-out forms. These scripts are incredibly fragile. The moment a data broker changes a single line of frontend code, moves a button, or updates their CAPTCHA, the legacy script breaks.  
+Because these companies evaluate success by ""requests sent"" rather than ""deletions verified,"" their systems mark the task as complete the moment the email leaves their server. If the broker ignores the email or their opt-out portal is broken, the legacy tool has no idea. You are left wide open until their engineering team manually updates the script weeks or months later.
+
+2. Enter the Autonomous Defense Grid  
+Real privacy in 2026 requires an architectural shift. Instead of treating data removal as a periodic chores list, it needs to be treated like a zero-trust corporate security perimeter.  
+This requires moving away from surface-level scraping to a dual-engine autonomous system:  
+ The AI Intelligence Layer (scrapersleuth): Instead of relying on rigid, static scrapers, an offensive system utilizes self-healing background agents. By leveraging AI to reverse-engineer broker infrastructure in real-time, it maps hidden internal mobile JSON APIs and semantic XPaths. When a broker updates their UI to hide an opt-out mechanism, the AI adapts instantly, bypassing web application firewalls natively.  
+ Continuous Background Auditing (The Sentinel Engine): A true defense grid never stops sweeping. It operates 24/7 in the background, treating every broker re-listing not as a minor inconvenience, but as an active perimeter breach.
+
+3. Canary Fingerprinting vs. Blind Trust  
+How do you actually prove a broker deleted your data? You don't take their word for it.  
+By weaponizing the request through Canary Fingerprinting, unique pieces of hyper-realistic decoy tracking variables (synthetic aliases, proxy emails, ghost relatives) are planted across data broker networks. If a broker claims your profile is wiped, but one of your unique canary tokens triggers a detection alert anywhere on the web, you have mathematically proven, indisputable evidence of non-compliance.
+
+The Competitive Edge: From Polite Requests to Legal Weapons  
+The fundamental difference comes down to accountability. Traditional tools send passive, easily ignored mass emails. They ask nicely.  
+An offensive protocol doesn't ask—it enforces. As the California Delete Act (SB 362) mandates strict compliance processing windows, a continuous tracking grid converts a data leak into a liability. The moment a broker willfully violates a deletion mandate, the system automatically:  
+1. Calculates the $200/day statutory liability.  
+2. Compiles a Forensic PDF evidence dossier containing the captured HTML string snippets of the leak.  
+3. Fires legal follow-up demands directly to the broker's compliance team.
+
+The Bottom Line:  
+Stop paying digital janitors to sweep water off a leaky deck. Others count ""requests sent"" as successes. True privacy engineering counts mathematically confirmed deletions and triggers severe financial penalties when data brokers fail to comply.  
+How many of you have noticed your data reappearing months after a ""successful"" removal? Let’s talk about how you're tracking re-listings.",https://www.reddit.com/r/IdentityTheft/comments/1u7407h/why_your_data_removal_service_keeps_forgetting_to/,AI,,AI
+1svk2on,Scams,1777142185,I keep getting scam call! I need to make them stop!!!,"I have been getting these weird scam calls for almost a year now. They keep leaving me these weird voice mails that are AI generated about a loan ""i applied for"" which i never did. It is also always a voicemail where they barely include the ""company"" they work for which is typically called ""Loan Underwriting"" it's sometimes the same AI  voice and sometimes it is different. But it is for sure an AI bot. I always block the numbers and report them, i never answer their calls, i also turned on this option on my phone to silence unknown phone numbers.  I also know for a fact they don't have access to info like my credit score bc i had it frozen so i couldn't get identity stolen. Is the best course of action to just ignore them or is there an alternative option i haven't considered?",https://www.reddit.com/r/Scams/comments/1svk2on/i_keep_getting_scam_call_i_need_to_make_them_stop/,"AI, AI bot, AI-generated",,"AI, AI bot, AI-generated"
+1uajovz,Scams,1781919277,Safe or not? IQ Test Scam,"Ok so I was bored and sleepy so I did an iq test by iqinternational.org and when i saw that the results were for .70£ i didnt even hesitate to pay it (in hindsight its very stupid i know) 
+
+However unlike most I noticed it was a hidden 50£ subscription and I cancelled it within the trial time (like 10 mins after I paid). I also contacted their support email, and then I have screenshot proof of every step after cancellation. I have also closed my card to any online transactions just in case. 
+
+I read the Payment Terms and I should be in the clear without it making an subscription however I was nervous since I saw some people on this sub say you had to cancel through the ai bot however the ai bot couldnt find my email address and in general was unusable. Am I in the clear? Has anyone seen the scam and successfully canceled without having to do the extra work? I know legally I have done everything right so far, I just really want to know if cancelling within the “trial” works or do these companies still go with the transaction? 
+
+(thx in advance ik this was a long post)",https://www.reddit.com/r/Scams/comments/1uajovz/safe_or_not_iq_test_scam/,"AI, AI bot",,"AI, AI bot"
+1wpmwwf,Scams,1790310403,AI helping scammers to scam people,"My partner was trying to add info but couldn’t do it online, so we called, turned out google AI gave the number to scammer that pretend to be from airlines. They asked for flight number, reservation number and full name, then said those are not confirmed tickets. They pushed for them to just add the IDs, and at the end disclosed they are travel agency.  Upon searching , looks like they are indeed scammers spamming their numbers all over the web that’s why AI can’t tell if it’s real or not. 
+
+Our flight if tomorrow with JAL to Japan. Apparently with the reservation number and name alone they can access the manage booking page, and see everything. Name, birthday, passport ID, and traveler ID
+
+Now I don’t know what to do and just very concerned. I canceled our check ins. Updated the profile to random info. Can’t believe all your personal info can be access using just last name and reservation.",https://www.reddit.com/r/Scams/comments/1wpmwwf/ai_helping_scammers_to_scam_people/,AI,AI,AI
+1ttz4ak,Scams,1780334533,[US] webinarjam pulled my contacts somehows,"I signed up for this 'free AI webinar' and it was hosted on WebinarJam. It was immediately ckear to me that it was actually pre-recorded which, whatever, I assumed it would be. What was suspect, though, is that they definitely pulled names of my friends and colleagues somehow and used the names to populate the fake 'live chat'. I went down the list and knew someone by every name and some names were very uncommon/unique spelling, just like the people I know. Also, names were not just from my Google email to/from,  but names of colleagues I have not communicated with through Gmail, but ARE mentioned in attachments, etc, in Google emails.  This is so shady! Did they read my emails and attachments? I didnt accept any t&c that would have allowed that.",https://www.reddit.com/r/Scams/comments/1ttz4ak/us_webinarjam_pulled_my_contacts_somehows/,AI,,AI
+1w3oqvj,Scams,1788205698,[US] Did I just mess up and give a scammer my info?,"I got a call from a number I didn’t recognize. They answered “Hey (my name) this is x from member services. I’m calling because you’re making payments on a credit card but still carrying a balance of $7,000” (this is true) and then asked my total credit card debt. I told him my debt, he said I might be able to qualify for a program to cut it back about 40%. He then asked me if there was any collateral on these cards, I told him no and he asked me to hold. After holding he came back immediately and said thank you for holding then as if he was speaking to someone else said “hey I’ve got (my name) here for you on hold he confirmed…” I can’t remember what he said after that, but then the call ended. 
+
+Looking back (to like 1 minute ago) I think I may have been talking to an AI voice. I feel stupid. I don’t know why I would trust that, I had a weird feeling up front and still told him what was going on. Am I screwed? I feel really anxious about this.",https://www.reddit.com/r/Scams/comments/1w3oqvj/us_did_i_just_mess_up_and_give_a_scammer_my_info/,AI,,AI
+1v41r2r,Scams,1784776021,Jurassic front discord messages,"I accepted 2 new people on discord and both recommended me this game called survival front, i have done my research and i know it could probably be scams aswell. But the problem i didn't talked to one of them for days and then send me a voice message, doesn't even sound like an ai voice or something. 
+
+I have my doubts and i think they are bots because the conversations with both of them went similarly. First they ""mistake me"" with another person, have some little chat and after ask me if i like strategic games or something. 
+
+This is messed up, i was really convinced that they were real persons.
+
+Can discord bots send voice messages? And this one was a girl with an accent and everything",https://www.reddit.com/r/Scams/comments/1v41r2r/jurassic_front_discord_messages/,AI,,AI
+1u8pcd9,IdentityTheft,1781736834,AI user+ Lloydminster,An AI developer is using my children's profiles and also all of mine to commit fraud and identity theft. I don't know what to do! I can't access emails or call anyone I need to as they are all filtered! Please report to Google developers or whoever it should go to! My name is Tamara Sapp from Lloydminster,https://www.reddit.com/r/IdentityTheft/comments/1u8pcd9/ai_user_lloydminster/,AI,AI,AI
+1s58uvh,Scams,1774628504,"[US] Google Meet and PCH scam needing ""Face ID""","I got a pretty normal scam call. Normally, I wouldn't post something like this, but the method was weird. It wasn't a normal phone call, it was through Google Meet with an email address. They asked me to turn on my camera so they could ""verify my identity"" and said it was federal law to do so and the lottery does it the same way.
+
+I was obviously skeptical but some things almost made me believe it:
+
+1. The award money wasn't some insane amount ($2.5 million)
+
+2. The contact they called with was ""publishershouse35""
+
+3. It didn't seem like I needed to do anything until they asked me to turn on the camera. I assume they were gonna use AI to idk make me say something I never said or maybe use my face as a filter so they could look like someone else?
+
+Anyway, just thought I should post because this one almost had me. Remember, if anyone calls you and needs you to do stuff for a reward, it's probably a scam.",https://www.reddit.com/r/Scams/comments/1s58uvh/us_google_meet_and_pch_scam_needing_face_id/,AI,,AI
+1v1kinn,Scams,1784551548,TrackAPet.ai Fale Renewal Scam,"Just received a convincing fake email from trackapet.ai which claims that my pets microchip registration has expired, and I need to renew it.
+
+I did click on the link, and enter my pet tracker id, it displayed all the correct info, and offered a “secure checkout” for $28 to renew, but by this point I was suspicious of the obvious AI nature of the web site - I did not remember registering our pet with any ai web site.
+
+So I looked up trackapet.ai, and found that it is a known scam. The scammers get your pet details from real pet tracking sites (probably from a data breech), then send you this fake renewal notice.
+
+I don’t know if they just want your $28, or if they steal your credit card info - as I didn’t click on the “secure checkout” button.
+
+Just be aware this is not a real pet tracking service, but a purely a scam.",https://www.reddit.com/r/Scams/comments/1v1kinn/trackapetai_fale_renewal_scam/,AI,AI,AI
+1x4e5sj,Scams,1791839622,Moomoo prediction markets,"Moomoo an online bank , investment, and trading platform gives false data in real time to entice customers into decisions nobody would otherwise make. 
+
+If you know anything about prediction markets, the more likely something is to happen, the lesser the payout of betting on it. 
+
+Moomoo showed me a statistical anomaly where they were offering $1 for every $0.01..for an event with a greater than 50% likelihood.  The problem is they lied. The data they streamed was totally inaccurate. They entice their customers into impossible bets by providing false data showing the event is more than likely rather than astronomically improbable. ...
+
+They even showed me I won after the fact. And their customer service claims none of it ever happened. They gaslit me last time into thinking I accidentally bet on the wrong outcome. ...but I have screenshots this time
+
+I noticed copper trading above its 15 minute target while offering $1 Yes contracts for 22¢ ( see first pic)
+So I said yes and bought some....copper continued to rise according to moomoo.
+In the second screenshot you'll see that copper continued to rise above target while $1 Yes contracts were being offered for $0.01. So of course I spent my $200 balance on them totally expecting to see a red vertical line immediately....but copper continued to rise even further above spot.
+In the third screenshot you see copper closed well above spot. And I assumed I made a small fortune.
+But when I checked my balance said $0.00. I talked to online customer service where a chatbot redirects you to a slightly better chatbot (or someone who doesn't understand the situation I'm describing).
+I expected to loose. But I didn't I was shown a win.",https://www.reddit.com/r/Scams/comments/1x4e5sj/moomoo_prediction_markets/,chatbot,,chatbot
+1vfyu6b,Scams,1785909705,[Philippines] Is WeStaffed.com legit as a recruitement agency to GCC countries?,"Hi! I was browsing LinkedIn for jobs abroad when I came across a job posting for medical technologists in the UAE. I was lucky enough to receive feedback asking for my credentials. This is different from We Staff that is based in the US. WeStaffed is based in the UAE - their website is in Yellow.
+
+  
+Is there anyone who has used their services and has successfully worked in the UAE or other GCC countries?
+
+  
+I double-checked the email handle of the recruiter who messaged me, searched manually, and even used ChatGPT to fact-check, but I would like to be sure since scammers are prominent everywhere right now.
+
+  
+Thank you!",https://www.reddit.com/r/Scams/comments/1vfyu6b/philippines_is_westaffedcom_legit_as_a/,ChatGPT,,ChatGPT
+1r5e85y,Scams,1771160925,Types of scams in online trading (Must read) Part 1 of 2,"Hi. I'm a profitable daytrader with 5 years experience and just came to drop this off for ya'll. Scammer now use AI and other advanced methods I'm exposing here. 
+
+
+
+Not everyone on the internet knows what they're saying. Using ict powerful tradimg methods a good measure of consistent profitability is 1 year with at least 20 trades, but I personally believe it should still be above 50% winrate. Other traders using other weaker trading methods demand at least 100 trades on 1 year (I believe should have +50% winrate). 
+
+
+
+I disagree with many traders who say you can be profitable with lower than 50% winrate as long as you aim for high profit targets (high reward to risk RR ratio). It doesn't make sense to me how you can get a guarantee of high RR ratio with momentum against you (causing you low winrate). 
+
+
+
+Many traders including some experts and I believe you need an edge in trading (something which happens more often than not - 50%+ winrate) for consistent profitability. 
+
+
+
+Why not just reverse your strategy direction to try and be profitable 🤣? 'Price can only go up or down'. 
+
+
+
+In my 5 year trading experience of my backtesting I saw trade histories of 6 months to be different with that of 1 year within about 5% more or less. I also saw those of 3 months to be different with those of 6 months within 5% more or less. I consider this when considering other mentors with smaller trade histories for trading basic. 
+
+
+
+I also hope you also do your own deep research on how trade histories and results can be faked and how to spot legit ones. Some good scam exposing in our industry are YouTube channels of Tommy Anytime, Mr Scam Exposer (Rydall Ficks) and Beststockstrategy.
+
+
+
+What most traders say are scams and fake proof of profitability include : 
+
+
+
+1️⃣ Showing singular trades instead of trade histories (many trades being scrolled),
+
+trade histories from demo/practice accounts (not real money) 
+
+
+
+2️⃣ Showing screenshots or videos of analysis software (e.g tradezella, myfxbook, kinfo) to a demo or fake unregulated broker, or bribing the company with money (they're not regulated) 
+
+
+
+3️⃣ Mentors/influences with a big following partner with an unregulated broker or shady broker to give home a fake account with profitable trade histories. Stay aways from IBs (marketers) of b booking brokers (conflict of interest). 
+
+
+
+4️⃣ Fake trading or trade histories from a fake white label server broker, which isn't regulated or with a different server name spellings (like examples I showed you above on my investor passwords) as of the actual broker 
+
+
+
+5️⃣ Shady brokers creating fake trade histories in their website backoffice (not trading platform) for copy trading to copy bad trades to your account. Copy trading is a scam in nearly all cases
+
+
+
+6️⃣ A b booking broker promoting a mentor/trader as the best trader. 🤣 Why teach people to take your money (we have one in big Zimbabwe done this and I won't mention cause I'm feeling lazy to go to court) 
+
+
+
+7️⃣ Without the presence of good and legit trade histories people showing off cars, 'Day in the life of a trader' videos, piles of cash and trading interviews of traders. 
+
+
+
+8️⃣ Trade histories of small periods like a month or less
+
+
+
+9️⃣ Making fake livestreams of trade histories using AI, if the person is really techy
+
+
+
+🔟 Making fake screenshots or videos of profitable trade histories using AI or photo editing. Which is why these days all trade histories should have investor password on a regulated account at best, or be verified/audited broker statements 
+
+
+
+1️⃣1️⃣ Trade histories from brokers/accounts with a regulating agency of a private company and not that of a government institution (like the suspect of Pocket options broker) 
+
+
+
+1️⃣2️⃣ Fake verified broker statements verified by the employee of an unregulated broker or some unknown, Unverifiable person or company also  with no reputation 
+
+
+
+1️⃣3️⃣ People on the world trading competitions who open only a few high risk trades at the beginning of the year and stop trading when the account goes in significant profit. You need to see trade histories. Trading competitions like Robbins only show the top 5 returns of the year
+
+
+
+1️⃣4️⃣ Profitable trade histories made by pump and dump schemes of low float stocks or cryptocurrecies. You can research on this, many people explain this on the internet. 
+
+
+
+1️⃣5️⃣ All scammers exposed by scam exposing channels as long as the author isn't biased or did bad research 
+
+
+
+  
+Part 2 of post is on a next post I'm posting...",https://www.reddit.com/r/Scams/comments/1r5e85y/types_of_scams_in_online_trading_must_read_part_1/,AI,,AI
+1wtoi8w,Scams,1790721795,[US] Does this seem like a rental scam?,"I'm looking to move into my first apartment soon, and I found a place I really like, but I'm a little worried it's a scam.
+
+I think the biggest red flag so far is the listed property management company has kind of an odd website. It generally is a little lackluster, it has a stock photo as its header instead of a logo, and there are only five listed rentals, four of which were all posted only a month ago. They *are* all listed on multiple sites under this company, so no red flags there, but that brings me to the next issue: the photos of the place.
+
+I personally really like a lot of the interior, but there are a few things that, if I'm trying to keep AI photos in mind, are a little odd. Some of the doors feel particularly skinny, and the layout of the space feels a little hard to wrap my head around. I ran them through an AI image detector, and they did show up as AI, but there are clearly AI company watermarks posted over the top of the images, so I don't know if that's causing it?
+
+Other then that and like one typo in a text, there haven't been too many scammy vibes though: I haven't been asked to pay before seeing anything, I have a walk-through scheduled later this week (although with a different person than who I was in contact with?), and it looks like it's priced around the same as previous landlords who have rented this property on Zillow before. It notably has been on the market for like two months now, though. 
+
+Does this sound like a scam to y'all? How much less worried can I be if the walk-through looks just like the photos online? Is it common for scammer's to be able to access the property for a walk through?",https://www.reddit.com/r/Scams/comments/1wtoi8w/us_does_this_seem_like_a_rental_scam/,AI,,AI
+1tbumr3,Scams,1778664863,AI-Generated Fake Marketplaces Are Poisoning Search Results and Stealing Card Data,"A secondhand marketplace, plausible-looking, priced too good to be true. VirusTotal showed zero detections. Everything green. The domain had been registered a few months earlier. That was enough to go digging.
+
+**The setup**
+
+The marketplaces sell everything, calculators, clothing, electronics. Product images and descriptions are scraped directly from legitimate eBay and Amazon listings. The sites have “that AI vibecoded feeling”: competent enough to pass a quick glance, sloppy enough to notice if you look twice. Most have been registered within weeks of discovery.
+
+Traffic comes from SEO poisoning. Compromised WordPress sites, taken over via malicious plugins or stolen credentials, have thousands of fake product listing pages injected into their sitemaps. These rank in Google search results and silently redirect visitors to the fake marketplace. The same product listing appears across a dozen different compromised legitimate domains, all pointing at the same checkout infrastructure.
+
+**The checkout**
+
+The payment flow is a Shopify clone. Enter your card, get redirected to a second page requesting the same information again, then a PayPal-lookalike loading screen, the URL changes, then a thank-you page, despite the card being declined. The failure is visible in the URL: `failure_code=failed`. The confirmation renders anyway.
+
+What follows: multiple charge attempts over subsequent days at amounts different from the original purchase. The item never ships. The goal is card data and personal information, not fulfilled orders.
+
+**Why it works**
+
+VirusTotal shows clean. The domain is new but not flagged. The product images are real because they were stolen from real listings. The checkout looks like Shopify because it was built to. The Google ranking comes from a legitimate compromised site. There is nothing in the user’s standard toolkit that catches this before money leaves the account.
+
+AI has reduced the cost of deploying this infrastructure to near zero. The attack targets people who know enough to Google “is this site legit” but not enough to interpret what they find.
+
+**IOCs**
+
+Marketplace: `sydney.nbcsi[.]com`, `dryoff.onetoll[.]shop`, `popeye.fivedemo[.]shop`, `offup.japanhold[.]shop`
+
+Redirectors: `desidrivingschool[.]com`, `curencares[.]in`, `abralipedema.com[.]br`
+
+Payment: `shirleymcgrady[.]com`, `yzoqrbiuar[.]asia`
+
+For security awareness programs: this is a useful concrete example. The failure mode isn’t a phishing email, it’s a Google search for a calculator that routes through a compromised driving school website to a fake Shopify checkout. Most people don’t have a mental model for that chain. Giving them one is free.
+
+ Write this as a daily Newsletter also",https://www.reddit.com/r/Scams/comments/1tbumr3/aigenerated_fake_marketplaces_are_poisoning/,"AI, AI-generated","AI, AI-generated",AI
+1rre0x2,Scams,1773281101,[US] How to help a friend post-romance scam?,"TLDR: female friend who is recently divorced is most likely in a romance scam and the first test/proof is in couple of days. How do I help her through it and to see the truth?   
+  
+I have a friend (both F50-somethings) who is just out of a 30 year marriage that was almost completely without physical connection for over 20 years. She jumped into online dating right away and has had a few in person dates but nothing stuck. 
+
+She is also ""dating"" a guy in London named ""Jack"" (she did tell me his last name but I don't remember it). She briefly showed me a video of him (tattooed white guy rotating toward the camera with a bouquet of flowers with the caption ""would you date a 40-year-old single dad?"") that looked like AI to me. 
+
+And then she said that he has bought her a Land Rover that will be delivered in two days, and she ""ONLY"" had to pay the import taxes. I asked her who she paid it to, and she said to Jack's assistant. I cautiously asked if she thought it sounded scammy, and she was immediately uncomfortable and muttered something about having the receipts (for the money she sent). I told her if this is a scam, she'll never get the money back.   
+  
+The weird twist is that she is actually going to London next week - trip was planned before she starting seeing 'Jack' - and plans to meet up with him, which probably made her trust him more. 
+
+Come two days from now, what do I say to her?",https://www.reddit.com/r/Scams/comments/1rre0x2/us_how_to_help_a_friend_postromance_scam/,AI,,AI
+1tqfbo7,Scams,1779999875,I think I had a scam interview,"I updated my Indeed profile to show my info to potential jobs, and very quickly had someone reach out via email for a remote graphic design position. It looked pretty legit, but the interview request was for a text-based chat on Teams. During the chat everything was very robotic, but again, seemed mostly legitimate. After the meeting it was noticed that they used ""kindly"" a lot, which seems to be a bit of a AI red-flag these days.
+
+The company is real, the job listing is real, the person (who I was supposedly speaking to) is a real person. I'm just questioning if it was actually them or not.  
+Nothing was downloaded, one link was clicked (seemed to be a real Teams link, unsure).
+
+When I checked their website again after the interview there wasn’t a phone number listed.",https://www.reddit.com/r/Scams/comments/1tqfbo7/i_think_i_had_a_scam_interview/,AI,,AI
+1qihr4q,Scams,1768952853,Potential muse scam?,"See the pictures at the end and tell me if you think they were AI generated or actually oil painted. I personally believe they were AI generated.
+
+Also I've seen mention of this ""Chase"" in other mentions of muse scams.
+
+And when i tried googling this so called ""Lisa trinity"" sponsor i actually found that lisa trinity is not a company but in fact a music artist and after searching some more i saw no indication that she even funds or sponsors projects like this. Maybe music talent sure but not stuff like this. The whole just smelled fishy to me so I'm glad i didn't give out an serious information. And if you're wonderingly what the scrubbed out part is, i gave my bank name which i didn't mind at the time cause i knew there was nothing this person would be able to do with just the bank name alone, i never gave this person any more information than that. Granted I will say tho that I almost fell for this trap but thankfully I'm simply too paranoid/cautious for such. No one's ever actually successful scammed me before btw, many have tried, all failed.",https://www.reddit.com/r/Scams/comments/1qihr4q/potential_muse_scam/,"AI, AI-generated",,"AI, AI-generated"
+1qhghzm,Scams,1768856229,Recovery Scams in Google ads,"I found an article about scams from AARP (linked from a comment on the sub) and it mentioned a group called ""Advocating Against Romance Scammers"". 
+
+When I google them the first thing I see is a Google ad from this site in pics and clicked it for curiosity. It looked really suspecious since I know that recovering scammed finds is basically impossible. I copied the link chatgpt which quickly suggested it was a scam (as I suspected).  
+
+So Google with all their AI power should be able to catch these if they want to but aren't. 
+
+If you search scam recovery there's also a Google ad for a similar scammy site at AI can identify as such. Any idea what can be done to get Google to take action?",https://www.reddit.com/r/Scams/comments/1qhghzm/recovery_scams_in_google_ads/,"AI, ChatGPT",,"AI, ChatGPT"
+1sgkuig,Scams,1775727222,Most SMM Panels are a scam! Becareful!,"https://preview.redd.it/n6f6x29fw4ug1.png?width=2248&format=png&auto=webp&s=7857135af5e88a1703f95a52a959e80f08c7ff34
+
+one day i was scrolling through reddit, etc and looked for SMM panel recommendations and came to this site. thought it was the most popular one and guessed that everything will be fine so i deposited $10 into it
+
+https://preview.redd.it/q09k7h1hw4ug1.png?width=1594&format=png&auto=webp&s=5d0bbc4ca556b9de5f7d1751b3c41895c3cd4c72
+
+bought some services,
+
+https://preview.redd.it/vlqwj3bjw4ug1.png?width=2596&format=png&auto=webp&s=8ff0be8206ac429a3b57631cc90c2cf4601dd02d
+
+and guess what? nothing was delivered after an hour. so i opened a ticket, asked what's going on, and the support only answered with ai-generated texts and responses. i got tired and just asked for a refund, and suddenly my account got suspended. what a joke.
+
+
+
+btw here is how their ""human"" support responded to my ticket:
+
+https://preview.redd.it/lxg67hdlw4ug1.png?width=802&format=png&auto=webp&s=39d4fa43fb54a58a2663fe2942131ee1d363de40
+
+absolute comedy.
+
+\*\*NOTE: most smm panels  are a scam, especially this one, they give incentives if u make fake reviews of their site on reddit, trustpilot, etc by giving a free credit and thats why there are a lot of positive reviews here and there, cuz if u look at their profile you'll see they are all fake accounts trying to get that free $0.5 credit for a fake review.
+
+peace",https://www.reddit.com/r/Scams/comments/1sgkuig/most_smm_panels_are_a_scam_becareful/,"AI, AI-generated",,"AI, AI-generated"
+1tpd4ye,Scams,1779904329,US: Is this a new kind of scam?,"I occasionally get those pig butchering scam texts and I just delete them. Yesterday, I got a text from an unknown Florida number. I don’t live in Florida or know many people from there. The thing that was different: this text sounded like the something someone in my life would say. The text told me that the sender was going to make a specific food from my culture and invited me over for some. It hit too close to home and gave me the creeps because it felt like the sender knew too much, but it’s not someone I know. Someone else in my family also got this text, but it’s definitely not someone we know. Is anyone else getting texts like these? Are they using AI to get more info about the recipient?",https://www.reddit.com/r/Scams/comments/1tpd4ye/us_is_this_a_new_kind_of_scam/,AI,,AI
+1wyo79a,Scams,1791244735,"[US] AI Creator Lab quoted me $6,000, then removed me from a webinar after I asked the price","I was interested in learning more about AI Creator Lab because the idea of getting connected directly with brands caught my attention. I already work with AI content, but the money being advertised seemed a little too good to be true.
+
+
+
+I applied and heard back almost immediately. I spoke to a recruiter and then had a roughly 45 minute call with someone from the team. I was quoted $6,000 USD to join, and financing was discussed. I was told that students could work with multiple brands, earn monthly retainers and commissions, and that $10,000 months would not require a team.
+
+
+
+They said they work with 12 brands. The names I wrote down or saw during the discussion were Rosabella Supplements, Physician’s Choice, Neuro Gum, Eggogen, Jayu, Afina, Iron Paws, Dios, Modern Antidote, Serene Herbs, and Micro Ingredients. I only know that these companies were shown or mentioned to me. I did not independently confirm every partnership.
+
+
+
+One thing that bothered me was the actual content strategy. From what I understood, the model is to run many accounts and push out a large number of AI product videos. During the call, I was told that if someone is running 10 Instagram accounts, bans and violations happen. I was also told that brand managers in the community help students dispute bans and try to get accounts restored.
+
+
+
+To me, that sounds like spamming low quality AI advertisements until accounts get shut down, then trying to bring them back. I also find it hard to understand why reputable brands would want their products represented this way. It does not sound like a business built around respecting platform rules or building something durable. It sounds like a quick buck operation.
+
+
+
+Today I joined a webinar hosted by Finn (last name redacted). The title was about students turning AI content into $10,000 to $50,000 months. I asked in the chat how much the program currently costs and said I had heard it was $6,000 USD.
+
+
+
+Right after I asked, I was removed. The screen said, “Access denied. The webinar administrator has restricted your access.” I included the screenshot with this post.
+
+
+
+I cannot prove what someone was thinking when they removed me, but the timing was immediate. Asking the price of a $6,000 program is a normal question. I cannot think of a legitimate reason to remove a potential customer for saying the price in a public chat.
+
+
+
+I did not pay them, so I am not claiming they took my money and delivered nothing. I am sharing the sales process I personally experienced. Between the huge income claims, financing, the high volume account strategy, unclear typical results, and getting removed after mentioning the price, this feels like a scam to me.
+
+
+
+If anyone has actually paid for AI Creator Lab, I would like to know what you received and whether you earned back the cost. Please keep responses public.
+
+https://preview.redd.it/degobau0mqth1.png?width=1521&format=png&auto=webp&s=2ccbe732231e668d9089a232207eee20ad4aa3d8",https://www.reddit.com/r/Scams/comments/1wyo79a/us_ai_creator_lab_quoted_me_6000_then_removed_me/,AI,AI,AI
+1qomtor,Scams,1769539985,If you’re a graphic designer be aware of this scam via email,"It’s the second time this person has sent me an email, both being under different names.
+
+This person always starts their email like this “Hello 👋 Are you available for commission ? (LOGO DESIGN/BRANDING)  I need branding package with 2 logo options I have a sample logo”
+
+The first time I got this email, they asked for 2 logos for a made up shoe brand named “Berke Custom BC” which I’ve seen reported here before, but the second time it was for a construction company called “Golden Prime”. They send you the sample logo, which is made with AI, and tell you to be creative with the second one. These two situations are like 3 weeks apart, and this second time they requested a lot more things for their brand: 
+
+“Firstly: Modification of the Existing Logo
+
+Adjust color palette and typography
+
+Make minor refinements to enhance the overall appearance
+
+Secondly: Creation of a New Logo
+
+Develop a completely new, professional logo
+
+Provide multiple design concepts and revision rounds
+
+Deliver high-quality logo files suitable for various applications
+
+Include a full brand identity guide (colors, fonts, styles, logo usage)
+
+Offer a high-end logo design with in-depth brand identity exploration (including optional market analysis)
+
+Final deliverables to include: PNG, JPG, SVG, PDF, AI/PSD formats
+
+Provide a complete brand identity package (color palette, typography selection, usage guidelines, etc.)
+
+Additional Services: Brand Media
+
+• Comprehensive brand media package including:
+
+Business cards
+
+Flyers/Brochures
+
+Banners
+
+Letterheads
+
+Catalogs
+
+Menus”
+
+I stopped replying after this email but I know the same thing would happen: they would say their budget is around $300-500 and ask to pay through Skrill. This is exactly what you have to lookout for, this Skrill app. The first time I kept replying to see where this was going, I said I would only accept payment via PayPal and they just kept insisting on Skrill. A friend of mine told me one of her friends got an email from the same person and they almost fell for the scam, as she did install the app, told the scammer and they sent a fake email pretending to be Skrill requesting her to pay for like a “Premium” account to receive the money.
+
+So please, be aware of this scam and if you receive an email similar to any of these, don’t even bother replying.",https://www.reddit.com/r/Scams/comments/1qomtor/if_youre_a_graphic_designer_be_aware_of_this_scam/,AI,,AI
+1vlz7ph,Scams,1786495153,[US] Ai missing cat found scam,"So I wouldn’t say I’m a full victim but recently out r can went missing so as any reasonable person would do we posted online locally and hung up signs, we received a text with a photo of the cat saying is this him, yes it was but he had a different collar on so we brushed it off and met about 20 minutes away waited ten ten more and then realized the picture was ai and the phone number came up to another states lost pet services. We were obviously upset but we don’t know how to follow up I don’t want them to be able to harm other people. Any questions just ask me in the comments. Thank you in advance for helping me out!",https://www.reddit.com/r/Scams/comments/1vlz7ph/us_ai_missing_cat_found_scam/,AI,AI,AI
+1tv1d30,Scams,1780428313,Android introduces fake call detection to stop deepfake scams,"Google added a feature to verify calls from your contacts are actually from who they say they are.
+
+>When a contact calls you and you’re both using Phone by Google, their device sends a silent confirmation signal in real time to your device to verify the call is legitimate and truly coming from the contact’s device.
+
+>If a scammer tries to impersonate your contact, that initial confirmation signal will be missing. Your device will instantly notice this and ping your contact's actual device to double-check. If their real device says, ""I'm not making a call right now,"" you'll get a warning on your screen advising you to hang up immediately.
+
+You and your contacts will need to have Phone by Google as the dialer app.
+
+I assume the callers must be already in your contact list and have RCS messaging between you and them.",https://www.reddit.com/r/Scams/comments/1tv1d30/android_introduces_fake_call_detection_to_stop/,deepfake,deepfake,
+1whhvjl,Scams,1789518553,[US] An update on Sternal Consulting (sternal.com),"Last year, this post [https://www.reddit.com/r/Scams/comments/1k086cl/scam\_warning\_steneral\_consulting\_is\_not\_a\_legit/](https://www.reddit.com/r/Scams/comments/1k086cl/scam_warning_steneral_consulting_is_not_a_legit/)  
+was created, commented upon, and then locked.
+
+Today I received an e-mail from a ""recruiter"" at Sternal.com, and researching the job, I found the aforementioned post.
+
+The posting was for a very interesting cybersecurity architect role in a company with a ""maritime system"".  My first WTF moment came when it mentioned infrequent travel to Arizona.  I'm not aware of any maritime companies in land-locked Arizona, other than a couple JetSki rental shacks on Lake Havasu and Lake Powell.
+
+It appears that sternal.com has a new IP address which is geolocated to Phoenix, AZ, and this block has a registration date in 2006, and was updated a couple of months ago.  Previously, their IP address was registed in India, and has a registration date recent to the initial 2025 posting.
+
+From every thing I can see in the email headers, this was bulk e-mailed.  I gave the following prompt to Google Gemini, and it was quote enlightening.
+
+Prompt: what is the hstory behind IP addresses used by the domain sternal.com?",https://www.reddit.com/r/Scams/comments/1whhvjl/us_an_update_on_sternal_consulting_sternalcom/,Gemini,,Gemini
+1soehzw,Scams,1776461957,Amazon SCAMMED me twice and won't take responsability,"I ordered a DJI action 5 camera from Amazon and when it was delivered it had a carton of Milk inside. This is the 2nd time it is happened. I ordered the same camera a month ago and I got some shoe cleaning spray. When I contacted Amazon, they blamed me for the trying to fraud them and won't return my money.
+
+This is the 2nd time I get scammed. This product was sold and shipped by Amazon and not a 3rd seller. This should be covered by their A-Z guarantee but they deny my refund.
+
+Any help with this will be appreciated. I can't get passed the AI wall of their customer service and talk to a human being. Any suggestions from the community will be helpful.
+
+What should I do?",https://www.reddit.com/r/Scams/comments/1soehzw/amazon_scammed_me_twice_and_wont_take/,AI,,AI
+1tcsffx,Scams,1778749119,TherapetMD: False advertisement,"TherapetMD: False advertisement. Total Scam. Ripping off money from people.
+
+
+
+I don't know how this company received a high trust rate, but clearly all you are seeing are probably AI-generated, BOTs, or paid comments. 
+
+
+
+I ordered products amounting to $112, and opt to avail the express shipping of $10 for a promise of shipping my orders within 1 day or maximum of 2 days. It has been more than 48 hours and I did not receive any tracking number and shipment notice. 
+
+
+
+I sent an email to the customer support, and even messaged using the chat hub, both, I received the same system-generated response--exactly the same even the spacing of words and punctuation marks.
+
+
+
+This is a lesson for me, and hopefully this comment will not be filtered. Why? TherapetMD is a total scam. Do not order. NEVER.",https://www.reddit.com/r/Scams/comments/1tcsffx/therapetmd_false_advertisement/,"AI, AI-generated",,"AI, AI-generated"
+1v64gmx,Scams,1784974464,"[TR] Father sending money to AI generated ""women"", how to stop him?","I want to give some context about me and him to eliminate some common solutions I see here. I'm 28, financially independent from him. My parents are divorced and I have done something where I decline his inheritence, thus I won't carry over any debt he may have.
+
+Long story short, even though I don't talk to him much I keep in touch here and there, and recently he was telling me about how he suddenly got some women showing interest in him to brag about it.
+
+He can't keep his pants down and the way things are these days I sensed something is going to be wrong, he pulled up some pictures of the women he is talking to online and the pictures they are aggressively AI...
+
+I told him about it and he brushed me off saying computers can't do something like this and that pictures look real, showed me their profiles and how their stuff is real but it's just painfully fake.
+
+  
+While I couldn't care what happens to him, he has sent several thousand Liras so far. Normally it is worthless money as of now, especially by US & EU standards, but he is retired and is the type to beg me occasionally for cigarette money. I'm scared that it will snowball quickly and he will end up ruining himself more.
+
+I didn't read the messages much and don't know what he's sending money specifically for, since it was just too disgusting to read your father sexting with likely other men masquerading as women.
+
+  
+How do I put some sense into him and stop this? He's blinded by lust and can't see what I tried to tell him.",https://www.reddit.com/r/Scams/comments/1v64gmx/tr_father_sending_money_to_ai_generated_women_how/,"AI, AI-generated","AI, AI-generated",AI
+1quyg9l,Scams,1770140177,[CH] Unknown number reached out to me asking if he could call me.,"So today a random unknown swiss number send a text on iMessage asking „Could i call you later?“
+
+I just put it in the spam folder and just thought it was some scam thing.
+
+And just 10min ago this number called me, i was sitting on my porch violently stoned so i didnt answer. He left a VoiceMail saying „You tried calling me earlier, could you please call me back etc.“ It was a swiss guy, sounded like \~50yo old. I know that even AI can speak swiss german now so im unsure here.
+
+Can i just send him a text saying it was not me who called him or is this some kind of scam?",https://www.reddit.com/r/Scams/comments/1quyg9l/ch_unknown_number_reached_out_to_me_asking_if_he/,AI,,AI
+1tvheh7,Scams,1780469498,[CA] Have you fallen for the tiktok ai book scam,"Please let me know where i can ask this to actually get answers hahah
+
+I am working on a youtube video covering the ai book scam that has been prevalent in tiktok comment sections over the past couple years.
+
+If you somehow have not seen these comments, pretty much they have hacked accounts that will spam book recommendations telling you to purchase any given book off of their website.
+
+The reason i call it a scam is because they use misleading marketing practices. Notable examples include Hidden Rulers Exposed by Daniel Cyler, The Censored Side Of Reality by Dorian Hale, and The Silent Dominion by Damian Cross. 
+
+I am curious:
+
+Has anyone actually decided to buy any of these books and realized after that it was AI?
+
+Did you receive any form of a book?",https://www.reddit.com/r/Scams/comments/1tvheh7/ca_have_you_fallen_for_the_tiktok_ai_book_scam/,AI,AI,AI
+1spba4u,Scams,1776550964,[US] Seelev Colostrum—Facebook Ad Scam,"It isn’t real. I broke my rule and believed the Facebook ad and did some research a few hours later. The entire wee site is AI complete with empty sections “insert company name here” and clauses saying they can send or not send whatever product at whatever price they want. Ugh. Way too many red flags that this is appear to be the AI project of a Nigerian man, from Washington D.C./MD/DE apparently based on the variety of addresses. Paypal cancelled it for me, thank the Lord. There’s also no info anywhere that Seelev is a real brand of colostrum, which is why I’m making this, for the poor fool who takes a moment to search for the company name online.
+
+I believe the company that accepts the payment through PayPal was zalo ent llc? Though at first I thought it was valon llc, but the kind Indian customer service lady spelled it out for me.
+
+I hope he repents of his AI deception. Mr. Ikpeme almost had me.",https://www.reddit.com/r/Scams/comments/1spba4u/us_seelev_colostrumfacebook_ad_scam/,AI,,AI
+1sbrq3o,Scams,1775254881,Craig's List / Facebook vehicle sales scams -- think twice before listing there,"I recently listed a vehicle on Craig's List, with cross-post to Facebook, and was surprised at the volume of current scam attempts. I've had two legit inquiries, covered over by so many scam attempts the past 5 days. I can't recommend even trying Craig's List or Face Book to sell a car right now unless you want to see the scams in action.
+
+Most are the ""fake vehicle report"" scam -- huge time waster! Some are being run by AI. After some back-and-forth to seem legit, the fake ""buyer"" springs the request for a vehicle report from a specific site you've never heard of. Some send a link, but others are more mature and send the name of the site first, as if they are asking for Kelly Blue Book or Car Fax. They have developed these sites to look legit and get picked up by SEO so you can find them. Here's how it works:
+
+1) Generic inquiry if your vehicle is still available or if you are selling X vehicle. 2) Trust building back-and-forth to sound like a legit buyer. 3) Request for vehicle report from some place you've never hear of (but you could successfully search for), possibly with some reason they want you to use that report site. 4) More trust building and a ""my name is X, what's your name?"" 5) Link of the site they are talking about (since you probably mentioned you have never heard of it). 6) If you express doubt, interaction continues on how they have cash and are ready to buy, why the site is the best to use, etc., etc. 7) Express you think it's a scam, and you will get fake offense and further attempt to build trust. 8) Divergence if you are dealing with an AI or a person. A person will disengage, but the AI will keep going so you can have fun with it asking questions that are slightly off (e.g. ""What kind of shoes are you wearing so I'll recognize you when we meet tomorrow?"").
+
+New twist on the fake vehicle report started yesterday. They will call your number, but not let it ring long enough for you to answer. Call back and you either get nothing or a ""full voice mail"" message. Text back and they start their con script as above.
+
+The other prevalent scam running is the the ""fake check"" scam. I've had three of these. They don't waste as much time, since there is no trust building phase. You just have to send them an e-mail and they reply back with their story on why they can't meet in person, but they will send a check for more that your asking price. Yea, right. Now they have your e-mail, phone, and potentially victim if you ship your car before finding out that check won't clear.
+
+I have a security background, so play along with these scams safely using phone numbers and e-mail accounts that can't be linked to my real identity. Unless you have similar setup recommend not following their links, sending them e-mail, or doing anything else that might compromise your security!",https://www.reddit.com/r/Scams/comments/1sbrq3o/craigs_list_facebook_vehicle_sales_scams_think/,AI,,AI
+1ttirc6,Scams,1780292088,"video explaining about it: https://www.youtube.com/watch?v=K0xQT2AwK_g
+[MT] scam alert about a roblox “ developer “","Got scammed out of weeks of work on a Roblox game
+
+i spent a lot of time working on someone’s roblox game. i made most of the scripts and the entire ui myself. they promised to pay me the whole time but never did. they fired me multiple times and rehired me over and over, then eventually just blocked me with no payment at all.
+
+they used the scripts i wrote to ban me from the game which is crazy to me. i still have all the game files saved. the account got terminated by roblox later on and after the owner blocked me, they couldn’t get anyone to work on it so they just ai slopped the entire game.
+
+i also found out this isn’t the first time they’ve done this to multiple people, i wasn’t the only one who got scammed by this person.
+
+if you’re doing dev work for someone always get payment sorted before you do anything. doesn’t matter how small or big the project is. i learned that the hard way.
+
+i have more evidence on my channel if anyone wants to see it. ( link in comments )",https://www.reddit.com/r/Scams/comments/1ttirc6/video_explaining_about_it/,AI,,AI
+1tex905,Scams,1778946360,Tony Robbins' AI Advantage Summit - garbage on top of garbage,"I watched all three days of this thing and I can save you nine hours: it's a $995 bootcamp infomercial stretched across a long weekend and disguised as a free AI education event.
+
+
+
+ Day one softens you up with motivational keynotes recycled from the 90s with ""and AI helps with that"" stapled on every few minutes, a ""proprietary"" prompting framework that's literally just ""tell the AI who you are, what you want, and what good looks like"" (something every free guide online has covered for years), and a live demo where someone clicked one button in a Google product and presented it as a masterclass to 600,000 people. Day two escalates: someone claims they rebuilt their entire business from a beach on their phone and nobody asks for a single receipt, there's a genuinely good neuroscience talk that has almost nothing to do with AI, and then the bootcamp pitch drops for the first time with a live ""hours saved"" counter ticking upward like a telethon scoreboard designed to make you feel like you're missing out in real time. 
+
+
+
+Day three is where it gets shameless: same bootcamp pitched three more times, every speaker's bonus course stacked on top to inflate the perceived value, a scripted FAQ segment to handle your purchase objections before you even voice them, and a closing keynote telling you to ""never leave the site of a decision without taking action,"" which sounds profound until you realize it just means ""put in your credit card before your rational brain catches up to your emotions."" 
+
+
+
+The entire architecture is deliberate: day one dissolves skepticism, day two builds desire, day three manufactures urgency and collects payment. There were maybe four or five genuinely useful ideas scattered across the whole event, but they exist to make the sales pitch feel earned, not to stand on their own.
+
+
+
+**tl;dr:** Free three-day event that costs you nothing except your resistance to spending $995 on a six-week course teaching you how to talk to an AI that will literally teach you the same thing for free if you just open it and ask.",https://www.reddit.com/r/Scams/comments/1tex905/tony_robbins_ai_advantage_summit_garbage_on_top/,AI,AI,AI
+1tdj9xa,Scams,1778812729,[US] Has anyone ever heard of the Silverhill Royal Prestige?,"I’ve been getting a strange phone call daily for over a week, sometimes twice in a day, and the only thing they say on the voicemail is “Silverhill Royal Prestige” then hang up. It’s pretty creepy.
+
+It sounds like the same person everytime, but it isn’t a voice sample and it doesn’t sound like AI. It’s a woman with an Indian accent. Sometimes you hear stuff in the background, and sometimes you can hear another person. 
+
+Googling it comes up with nothing except Royal Prestige cookware. The phone number shows up as coming from Kent, WA ( I’m in Seattle ) but googling the number comes up with nothing. 
+
+Does anyone know what this is? I’ll probably end up blocking the number but I’m also intrigued.",https://www.reddit.com/r/Scams/comments/1tdj9xa/us_has_anyone_ever_heard_of_the_silverhill_royal/,AI,,AI
+1r5fmiv,Scams,1771164818,Scammed and Ignored by Civitai (www.civitai.com),"Hello. I'm posting this to share my experience with Civitai, a platform that I believe is engaging in unethical practices. I earned 1018 Yellow Buzz (Civitai's premium currency) through their so-called Knights of New ""game"", which is essentially a miserly job of rating AI generated pictures. However, I only received 523 Yellow Buzz. The remaining 495 was held in my gold balance for over three days and then disappeared without conversion (screenshots 1 & 2 attached for proof).
+
+That was in December 2025 and I contacted their support team regarding this issue. The support agent confirmed the initial balance but couldn't explain the missing rewards, so I asked them to escalate the ticket to their supervisor or the appropriate team. I patiently waited for more than a month (my ticket status remained as ""being processed"") and in January, they closed it without any answer or resolution.
+
+I immediately reopened the ticket since the issue still remained unresolved. Some hours later, I found out that I couldn't access their support center anymore (see screenshots 3 & 4). At first, I thought it was a server issue but as days went by and the situation didn't change, I suspected they had banned me from accessing their helpdesk and I decided to create a new account to try to reach them out. I submitted a new ticket linking the previous one and asking them why I wasn't able to access their support portal with my main account. As you may have already guessed, they cowardly blocked that account too without any answers, which is baffling for any well-respected and serious company.
+
+I know I'm not going to get anything back from them and, to be honest, I couldn't care less about 500 ""virtual coins"" but, and I told them this as well, I do care about accountability and fairness, things that Civitai sorely lacks. I'm publicly sharing this to raise awareness about their unacceptable behavior and how poorly they treat their userbase. I hope you find this post helpful. Thanks for reading.",https://www.reddit.com/r/Scams/comments/1r5fmiv/scammed_and_ignored_by_civitai_wwwcivitaicom/,"AI, AI-generated",,"AI, AI-generated"
+1rdanuq,Scams,1771921337,[UK]At my whits end with dad and scams.,"Just wondering if anybody has any experience or suggestions on how they may have helped family. So my dad two year ago had a second stroke a TIA and six years ago we lost my mom by cancer. 
+
+Ever since every social media thing is the stuff of my
+
+Nightmares. I now have to watch his Facebook to stop him liking random AI videos of women him thinking they are real then him talking to them. I managed to get fb under control can’t do parental controls because when you select a young age in the UK you have to provide a selfie of yourself to prove the age so can’t do that with his account. 
+
+TikTok I will be getting rid of soon off of his iPad because he is using it for the same reason he used his fb. But to top it off and this is where I have really lost my mind with him. I went to see him recently and we had an issue with his mobile so had to call EE to fix it. Took this opportunity to look through his phone can see he’s been messaging scammers ( he doesn’t think they are scammers) with his name and selfies of himself.. 
+
+I have told him numerous times about scammers and specifically about romance scams I’ve provided information from local council, local police articles. I’ve given information in form of videos you name it I’ve show him, but when I went down recently I can see he has given his name out and selfie to a scammer and when talking to him I said  wtf is that? He said “it’s ever late she’s a billionaire and wants to be friendly with me. 
+
+I lost my Sh\*t with him cause I’m trying so hard to protect him and he’s found another way to contact them I’m honestly at a loss with him we are trying to sort power of attorney now because this is beyond a joke we don’t feel like we can take him back to a basic phone like a Nokia brick because if there is an emergency the ease of a touch screen phone is easier for him. We like him having access to WhatsApp for messaging us and phone calls incase other options fail. 
+
+But I honestly don’t know what to do anymore I’m thinking of setting parental controls up on the iPad now I know how to do it. But I don’t know anymore and don’t know how to protect him has anyone else experienced this? I’ve even gone into the virgin internet settings to stop certain thing and I am convinced that’s not doing anything. 
+
+Sorry for the long message",https://www.reddit.com/r/Scams/comments/1rdanuq/ukat_my_whits_end_with_dad_and_scams/,AI,,AI
+1w8rexq,Scams,1788686659,Beware of micro1's fake postings,"Most of the high-rate projects there are most likely fake. I've worked as a research engineer for two of the biggest tech-companies in the world. I've graduated from IIT, Delhi (India's most prestigious institute), and have done MS+Phd (Algebraic Systems). Furthermore, I'm a gold medalist at IMO. For the greed of some significant passive income,   
+  
+I've wasted more than 8 hours in interviews with Zara, their AI recruiter. Everytime they provide some vague feedback which isn't even true. Therefore, I believe only the low-rate generalist, annotation roles are genuine, everything else is just click-bait. 
+
+They use the interviews to train their own AI for free.
+
+So, either they are a scam, or they only hire nobel laureates for the experts roles",https://www.reddit.com/r/Scams/comments/1w8rexq/beware_of_micro1s_fake_postings/,AI,,AI
+1vy3scs,Scams,1787673359,BOOK AUTHORS LOOK OUT,"Author Solutions is a scam, and will take all your money. They prey on everyone, mostly young, and new book authors, even people that have disabilities. 
+
+They have set up so many fake reviews and have taken book authors videos making out that they helped them accomplish publishing their books.  
+They’ve also set up many websites and gotten themselves all over the internet, tricking the web into thinking they are “legitimate” and a “real company”.
+
+They are really good at pretending to be a real company, many people including me has fallen for their tricks, and lost all their money.
+
+If you get any messages of “book publishers”, “editors”, of them saying they want to review your book and they send a review back. It’s all written in AI, even their chats are AI, all they change is your name and minor things.
+
+There will be two numbers they work with, the so called “manager” and the so called “editor”, they are the same person. 
+
+If they make you pay upfront and are casual about it, don’t trust it!!! New book authors don’t know about this stuff and they will take advantage of you, and try to get all your information.
+
+You never pay for a book publishing upfront, I found that out recently, maybe I should’ve realised that, but it’s too late now. So I’m writing this to try to help people. And to also see who else has gotten scammed by a so called “book publishing company”.",https://www.reddit.com/r/Scams/comments/1vy3scs/book_authors_look_out/,AI,,AI
+1x1uq77,Scams,1791574473,[US] FedEx application,"So I applied to be a package handler for FedEx I believe I used their official site and they use paradox ai for the application process and that's how they contact you as well. They contacted me with Olivia from FedEx which is the ai bot they use. I looked this up on Google it says it's their official email and stuff and I got an email for a background check today after I applied the other day and the form they use with is powered by paradox ai was asking for my address, move in date, SSN, birthdate, and my mom's maiden name. That got me a little skeptical and I'm unsure of if it's legit. I've asked Google they say it is but that's google ai so I don't know if I can trust that. I attached a screenshot of the form with all the info they want from me.",https://www.reddit.com/r/Scams/comments/1x1uq77/us_fedex_application/,"AI, AI bot",,"AI, AI bot"
+1sjpxqa,Scams,1776026410,What do I do about this scam??,"This is the first time I’ve ever commissioned somebody to make art. As you can imagine, I was very excited to get a reference sheet made of my fursona by a fellow artist! Honestly, my excitement just stopped me from thinking this whole thing through.
+
+In short, I got scammed by this person, being given an AI-generated image rather than something hand-drawn and made with effort.
+
+They are also aware I am a minor, and do not have that much experience with this type of money handling. I’m nearly certain they took advantage of that.
+
+ALSO, they later mention using an AI detector to see if they’re lying or not, but the problem with that is the fact that it has a large human-edited part over the top of it. The preview marks most definitely mess with the detection accuracy.
+
+Here is the “drawing” they gave me, and how the dm’s after that went. (Ignore the dumb text bubble I have!)",https://www.reddit.com/r/Scams/comments/1sjpxqa/what_do_i_do_about_this_scam/,"AI, AI-generated image, AI-generated",,"AI, AI-generated image, AI-generated"
+1ui47ow,Scams,1782670011,ChatGPT is giving highly dangerous and malicious links.....,"I was just using chatgpt as usual and it recommended me an app, when i clicked a link a page opened with i am not human captcha, clicking on captcha it says to perform some powershell commands on pc, and being a tech person i just knew that isn't any captcha anymore, not even a simple scam but a whole threat for your pc. i pasted that command somewhere else to see whats it and that was just direct hijacking😯 of my pc with my own hands.  
+Here is the google chat where i researched about it for more details and also the screenrecording of that scam...🫨🫨🫨  
+\*well i didn't get into the trap...
+
+the google chat for more detail -
+
+[https://www.expandurl.net/httpservice/retry/enablejs?sei=j2JBaoZ85Kiq2w-uvYP4Bw](https://www.expandurl.net/httpservice/retry/enablejs?sei=j2JBaoZ85Kiq2w-uvYP4Bw)
+
+
+
+![video](zg8s6180c2ah1)",https://www.reddit.com/r/Scams/comments/1ui47ow/chatgpt_is_giving_highly_dangerous_and_malicious/,ChatGPT,ChatGPT,ChatGPT
+1x3idoj,Scams,1791749935,OpenGen Unexpected auto-renewal charge of $29.99 without any prior reminder or notice,"I tried out OpenGen to test their platform, but I was deeply disappointed to find an unexpected charge of USD 29.99 (PHP 1,928.44) on my debit card under the descriptor ⁠0WWW\* OPENGENHELP.COM⁠.  
+What hurts the most is the complete lack of transparency. I received zero advance notice, warning email, or reminder that a trial/subscription was about to convert into a recurring monthly charge. For a family on a tight budget, having nearly ₱2,000 silently deducted without warning is a huge blow—those funds were specifically allocated for our monthly electricity bill.  
+While the AI features themselves might seem interesting during a quick trial, their billing practices feel designed to catch users off guard. I have reached out to support requesting a full refund and filed a formal dispute with my bank.",https://www.reddit.com/r/Scams/comments/1x3idoj/opengen_unexpected_autorenewal_charge_of_2999/,AI,,AI
+1smqhm3,Scams,1776305874,"[US] Book Scam, probably AI slop - https://carterbrysonbooks.com/bookss/","My wife just finished reading ""The Pilates Poisoning"" and had been complaining about the writing making no sense and occasionally repeating itself. I jokingly suggested to write a review on the author. When I visited the Amazon page, that's when I entered the rabbit hole.
+
+There were no reviews for this book. I was curious because I thought ""surely, we'll find some negative reviews on at least one of his books"". Turns out, the author has a ton of books!
+
+Not only that, they are getting published days apart from each other. Smells to me like AI slop.  
+The books are getting sold on Amazon, Barnes & Noble, and a few others.
+
+But wait! There's more. I noticed on the title of the web page a URL FOR A DIFFERENT SITE, with a different author, different books. I searched that page and found another.
+
+I can't post the link on this forum, as per the rules, but I can tell you that the author names are:
+
+* Jason Thomson
+* Trevor Jensen
+
+If you just replace the name in the original URL, you'll get the site.
+
+Is this guy just making a killing off of generating books with AI and selling them on all these websites? Is it a money laundering thing? Either way, huge waste of time.",https://www.reddit.com/r/Scams/comments/1smqhm3/us_book_scam_probably_ai_slop/,AI,AI,AI
+1subvxr,Scams,1777026682,Telegram Account Overtake with Voting Request,"My telegram account was overtaken in a very interesting manner, maybe my story helps someone in the future.
+
+Some context, I live in Germany and my language and the majority of the messages are in German. Luckily, Telegram is not my main messenger. I use it only for a few friends who speak Russian. One friend speaks only German.
+
+A week ago I was messaged by an old school friend who asked me to participate for a vote for a painting competition of his niece (I was not so close with him to know whether he has a niece, so I believed it). I mean we all received  sometimes such messages to vote for some school competition. But the message seemed to be genuine. Except, now in the retrospective, of the fact that the school is in Ukraine and the friend is from Northern Russia, I went to the link, and voted.
+
+The voting page asked me for a telegram QR proof, to validate that I am a human - which sounded plausible for me (to prevent bots for voting). After voting I was in a group, which was empty with a ""thanks"" message - they just wrote there participants get a small price after the voting is over. Today, 5 days later, I see a notification on my phone that I need to login, and I thought the telegram app had an update where the credentials were cleared. However I could not login with my phone number, it said ""too many attempts"".
+
+In the meantime, the attacker wrote to my contacts messages for money, but lucky me it was in Russian, so a German-only approached me in other messenger and asked why I ask for money.
+
+In the end I have probably to give up my account and I am lucky to not use it very often. Also a learning lesson to me to use 2FA.
+
+Now I also understand why LLMs are such a powerful tool in the hands of hackers, if the hacker would use an LLM to write more personalized messages in the right language he would have more success. He could also go over the messages and spend a lot of time to get more information about the account owner.",https://www.reddit.com/r/Scams/comments/1subvxr/telegram_account_overtake_with_voting_request/,LLM,,LLM
+1r1xnl5,IdentityTheft,1770817217,‘Deepfakes spreading and more AI companions’: seven takeaways from the latest artificial intelligence safety report | AI (artificial intelligence),,https://www.reddit.com/r/IdentityTheft/comments/1r1xnl5/deepfakes_spreading_and_more_ai_companions_seven/,"AI, Artificial Intelligence","AI, Artificial Intelligence",
+1u9gm8q,Scams,1781812569,[FR ]Notification suspecte de payement chez SumUm,"Bonjour,
+
+&#x200B;
+
+J'ai reçu il y a quelques minutes une notification de mon application banquaire (Boursorama) indiquant une autorisation en cours de payement chez SumUp.
+
+&#x200B;
+
+Habituellement ce genre de notification apparaît lorsque je dois confirmer un payement en ligne avec mon téléphone. Et j'ai reçu très peu de temps après une notification de confirmation de payement.
+
+&#x200B;
+
+Je n'en suis pas à l'initiative bien sûr, et je n'avais jamais entendu parler de SumUp avant. J'habite à Lille, pas si loin de Tournai mais je n'y suis jamais allé. Je n'utilise presque jamais ma carte physique, uniquement via Google pay ou bien en ligne.
+
+&#x200B;
+
+Je vous met un screen de la 2eme notification, la première n'est plus la car j'ai cliqué dessus.
+
+&#x200B;
+
+&#x200B;
+
+J'ai immédiatement bloqué ma carte et j'attends d'en savoir plus pour savoir que faire.. pouvez vous m'aider s'il vous plaît ?
+
+&#x200B;
+
+Merci beaucoup d'avance",https://www.reddit.com/r/Scams/comments/1u9gm8q/fr_notification_suspecte_de_payement_chez_sumum/,AI,,AI
+1sxzean,Scams,1777377816,Book insight/inquiry scam?,"So I know it has to be a scam. I tried researching unsuccesfully so I just want to let others be aware plus also curious what is the end goal?
+
+Received an email from ""Hellen Hatley"", generic gmail btw, that said:
+
+>Hi itsjustahaiku,
+
+>I spent some time looking closely at **short story I self published 10 years ago**, and what stood out was how the story... 
+
+>8 paragraphs of very story specific details/analysis on the story. 
+
+>Looking at **story**, there are a few specific positioning adjustments that could strengthen how it reaches readers.
+
+>If you are open to it, I would be glad to share those insights in a practical way.
+
+>Would you be open to that?
+
+>Warm regards,  
+Batley Stone
+
+Yes, the sign off name was different than the one in the email address. So are they gonna offer me some service I have to pay for and first try to hook me with AI praise? Any info is appreciated.",https://www.reddit.com/r/Scams/comments/1sxzean/book_insightinquiry_scam/,AI,,AI
+1wtnevu,Scams,1790718988,UK /US Ai voice clone of friend,"I’m from the UK and received a call from an 020 number I didn’t recognise. It left a voicemail saying “hello (my name), it’s (my friends name) from Clearwater, very close to where my friend lives in Tampa, USA.
+
+It sounded exactly like my friend, but I immediately knew it was dodgy as he didn’t live in that location and he wouldn’t call me to say that. 
+
+When I shared it with him he was weirded out as it wasn’t him and knew he had been compromised.
+
+I’ve received 2 of these voicemails / calls now.
+
+Any advice for me and my friend please!?",https://www.reddit.com/r/Scams/comments/1wtnevu/uk_us_ai_voice_clone_of_friend/,AI,AI,
+1rtfyij,IdentityTheft,1773484022,Severe cyber attacks. When does it end?,"I own a small construction business outside Philadelphia.  I'm not a computer savvy guy so a lot of the words and phrases I'm about to say might not be right but I'm trying my best.  I've been under hostile attack since late October when I found..."" stumbled "" on my accountant and my business partner hiding accounts, loans, and payments in my QBO.  It's started off with I saw 2 phone numbers in my find my,  my HomePod was listed as a phone number, I couldn't log out of Apple ID ( said I didn't have permission ) . Then I noticed mail not being delivered when it was suppose to , my battery was on overload, and my phone was always on silent... I was missing calls left and right.  I called Apple probably 100 times before Christmas trying to figure out what was going on.  One lady told me she's see a lot but this is some other sh\*\*... But none would actually help and or tell me what was going on.  It would take me 3 hours daily to get back into the platform I was trying to access. These people were changing the passwords faster than I was.  I worked my way through AT&T, Apple, comcast( my WiFi scans were showing over 70 netowkrds with more than 40 known devices--- most iPhones and laptops) slowly making my own analysis.  
+
+What I’ve documented so far:
+
+	∙	Financial fraud — QuickBooks manipulation spanning 16+ months, fraudulent transactions, possible SBA loan fraud, and business funds used for personal expenses by others
+
+	∙	Account takeovers — Google (22 active sessions I didn’t create), Apple ID, Capital One business account locked by an unauthorized administrator, GoDaddy email access for 6 months without my knowledge, Microsoft 365 tenant compromise
+
+	∙	SIM swap / phone fraud — AT&T account showing unauthorized verification contacts, fraudulent device purchases at two local stores, 17 devices/SIMs on my account I didn’t authorize
+
+	∙	Device compromise — Apple MDM “Work and School” profile installed with no organization name, Dynamic Island showing active recording with screen locked, iMac remotely locked via Find My
+
+	∙	Physical surveillance — Property purchased via sheriff sale showed signs of pre-installed surveillance infrastructure. Underground anomalies, coordinated WiFi networks (77 active, patterned BSSIDs), and suspected physical tampering with my truck (frame crack with field-repair weld, cut wires)
+
+	∙	Google Drive — Investigation folders I created in January 2026 found completely empty.
+
+I've recovered more than 15 electronics that have been manipulated . He'll, I called the police on Xmas and found my first "" bug"". He looked at it and said, "" well what do you want me to do with it? If I were you I'd go on Amazon and buy one of those things and throw them out"". 5 days later that bug, which I can upload photos, was released back to my then girlfriend who is now confirmed involved .  No report... no help.  I've purchased 6 laptops since dec31 , some cash no WiFi and they all get incoporated in their Mdm groups.  I used netspot pro to show the active surveliance at the residence I was living and my brand new truck including 2 bullet m2 antennas . Comcast senior security said bot system but it was after the line came in so"" smacking hands together"" not my problem. Local IT company... "" not nearly qualified... found a bunch of Trojans with eessnet.  
+
+Insert AI backup---
+
+What I’ve done:
+
+	∙	Filed FBI IC3 complaints
+
+	∙	Made multiple visits to the FBI field office
+
+	∙	FCC complaint against my carrier
+
+	∙	Had malware professionally removed from my devices
+
+	∙	Built a full forensic evidence package including chain-of-custody documentation
+
+I’ve been living out of hotels for safety. Law enforcement has been slow to act but I’m continuing to push.Old girlfriends parents work at att and Comcast. I spent 30xxx on a lawyer FOR NOTHING!!! Go daddy confirmed forwarding rules since last feb.  ABM since 2019!!! I now have a ton of computer proof but I can't get help.  I had a suspected id theft criminal--- pull a weapon on my cause I was getting to close but I still can't get help.  What else can I do? I'm starting to lose it mentally and it's still happening .  I'm at wits ends??",https://www.reddit.com/r/IdentityTheft/comments/1rtfyij/severe_cyber_attacks_when_does_it_end/,AI,,AI
+1wmcaik,Scams,1789996015,[International] Sharing my attempted dating app scam experience so others can recognize the signs.,"So I matched with someone I thought was pretty but nothing out of the ordinary on a dating app. First red flag was that she immediately wanted to move to whatsapp after a few messages on the app but since I wasn't aware of this scam I didn't really think too much of it, then her profile on the dating app was gone (huge red flag should've dipped here). I've had other chats where they wanted to move to whatsapp and it turned out to be genuine just because the dating app chats usually suck. However as soon as we started talking on whatsapp she was using heart emojis and endearing talk which I found to be very strange when you've just started talking. 
+
+I decided to give her the benefit of doubt and continued the conversation for a while. It felt pretty genuine and the replies I received seemed well thought out, she even sent voice recordings of ""her"" talking (I guess to make it seem even more real). My gut did tell me something was off from the start but it seemed like a good connection so I ignored it at first. Then when she claimed she did not have any social media because ""her crazy ex deleted them"" I started having serious doubts.
+
+
+
+So that's when I decided to take my gut feeling seriously and started doing some digging and reading about romance scams and that's when it clicked for me, pretty much everything matched (extremely quick with the endearing talk, wanted to move away from the dating app, claimed to be from Singapore but lived in the UK which is a different country from mine and last one no social media) except that she had not gotten to asking for money yet since we had only been talking for 2-3 days.
+
+
+
+So I started asking more detailed question like what's the name of the place she claims to work and stuff like that but she only gave vague answers like she's not comfortable disclosing that and whatnot. By then I had already realized it wasn't real but to confirm I told her I barely remembered what she looked like and asked if she could send photos of herself which she did. I compared the resolution on the photos and noticed they did not have consistent resolutions (not taken with the same phone/camera most likely) and one AI checker + image reverse search later I managed to find one of the actual real photos that had been manipulated.
+
+
+
+I just wanted to share this and say if your gut is telling you that something is off it's probably best to listen. Luckily I never sent anything private that could've been used as extortion (PSA: never do that until you've actually met the person)
+
+
+
+While it sucks I wasted 2-3 days talking to someone I thought I had a good connection with I did learn some valuable lessons from it which I why I shared this now so perhaps if others that may end up in the same situation can learn from it too before they get in too deep.",https://www.reddit.com/r/Scams/comments/1wmcaik/international_sharing_my_attempted_dating_app/,AI,,AI
+1silftt,Scams,1775919818,Ai TikTok scam Buyer beware [US],"I'm just attaching one video but 100's of them have popped up in the last 30 days. 
+
+Each of them have a different website and as crazy as it sounds 95% of the people viewing these videos have no clue. 
+
+if you type in Mario lamp, Goku lamp or even ""resin lamp"" on TikTok or other platforms you will see the different videos. they use every ethnicity and every story you can think of always starting out with a sad story or hate comment (which i believe they are using the comment to help hide any ai inconsistency)",https://www.reddit.com/r/Scams/comments/1silftt/ai_tiktok_scam_buyer_beware_us/,AI,AI,AI
+1v7vjs5,IdentityTheft,1785144982,A charge for a Use AI subscription hit my card and my first reaction was pure who authorized this,"Checked the statement. Renewal date, standard price, all present and accounted for. Turns out I'd signed up, used it for one project, thought I'll deal with this later, and then, shockingly, didn't.
+
+How does everyone else actually handle this without it becoming a weekly admin chore? Spreadsheet people, calendar-reminder people, dedicated-card people, or just the brave souls who eyeball their bank statement and pray?",https://www.reddit.com/r/IdentityTheft/comments/1v7vjs5/a_charge_for_a_use_ai_subscription_hit_my_card/,AI,AI,
+1u2cchh,Scams,1781119880,"I came across a post, that someone accepted a job offer, completed onboarding, and handed over their banking information","I initially posted this in my other reddit community and womenintech.  It got good response so figured, it would be best to share with similar communities in case it helps others out as well. 
+
+I came across a post, that someone accepted a job offer, completed onboarding, and handed over their banking information
+
+This is not a story about someone being careless. It's about how scary these scams have gotten.
+
+Job scam losses were reported to be around $752 million in 2025. The FTC received 31,000 reports in the first three months of 2026 alone. The newer ones have polished websites, real recruiter profiles, multiple interview rounds, and full onboarding paperwork. Some now use deepfake video calls to impersonate actual executives.
+
+One Bay Area professional lost $176,000 to a fake offer built entirely on AI-generated communications...
+
+The one thing worth memorizing: a real job pays you. You never pay a job. If any opportunity asks you to deposit money to earn money, it's a scam. Every time.
+
+No exceptions!
+
+Before you trust any offer, check these:  
+\- Did you find the recruiter independently, not through the contact info they sent you?  
+\- Does the email domain exactly match the company's real website?  
+\- Is the role listed on the company's own careers page?  
+\- Have you been asked to pay for anything upfront?  
+\- Are you being pressured to decide fast?
+
+If you spot a fake listing: Report it at **ReportFraud.ftc.gov** and share the URL when you post about it publicly. That link is how investigators find patterns and shut operations down. Don't just screenshot it. Report it.
+
+If you already handed over the following information below, move now!  
+\- Banking details: Call your bank immediately and ask about reversing transactions. Speed is everything here.  
+\- Social Security number or ID: Freeze your credit with all three bureaus, Equifax, Experian, and TransUnion, today. Then place a fraud alert.  
+\- Personal documents: Go to **IdentityTheft.gov**. They will walk you through a personalized recovery plan step by step.
+
+If this happened to you, you are not naive. These operations are run by people who do this full time, and they are very good at it.",https://www.reddit.com/r/Scams/comments/1u2cchh/i_came_across_a_post_that_someone_accepted_a_job/,"AI, deepfake, AI-generated",,"AI, deepfake, AI-generated"
+1s6w3kz,Scams,1774793407,I Wrote a Book About Fake Relationships. Then a Scammer Tried to Have One With Me.,"I self-published a book last year called \*That Ship Has Sailed: How to Break Free from Obligationships and Find Real Connections.\* The premise is simple: most of us are trapped in relationships held together by guilt, habit, and the fear of being the one who walks away first. I coined a word for them — obligationships — and wrote a whole book about how to spot them and get out.
+
+This morning I got an email from someone named Kathryne Hanson, ""Coordinator"" at something called Constant Reader, telling me my book had been selected for their ""Q1 Book Feast"" feature. She wanted to share how they'd introduce my book to their readers and ""support meaningful engagement and reviews.""
+
+It was, without question, the most polished scam email I've ever received.
+
+\## How I Knew
+
+The flattery was specific. She used the word ""obligationships"" correctly. She referenced the themes of the book accurately. If you weren't paying attention, you'd think a real human had actually read it.
+
+But a few things gave it away:
+
+\*\*She never bought the book.\*\* I checked my KDP dashboard. No new sales. No new reads. Nothing. She later admitted she'd only seen the listing and preview. So everything she ""loved"" about my work came from scraping the Amazon page and feeding it into a prompt.
+
+\*\*There was no website.\*\* ""Constant Reader"" sounds great — it's a term with literary history going back to Dorothy Parker and Stephen King. But search for it as a book promotion service? Nothing. No site. No social presence. No digital footprint at all.
+
+\*\*Q1 is over.\*\* She pitched me on a ""Q1 Book Feast"" on March 29th. Q1 ends March 31st. If you're going to invent a seasonal promotion, at least check a calendar.
+
+\*\*""Here's the truth"" with a colon.\*\* That's AI phrasing. It's the verbal equivalent of a stock photo. Nobody who actually writes — or reads constantly — structures a sentence that way.
+
+\*\*The structure was a sales funnel, not a conversation.\*\* First email: flattery, no details. Second email: more flattery, vague reference to ""next steps."" Third email (after I called it out): the reveal — a $20 ""reader appreciation fee.""
+
+\## How It Played Out
+
+I responded to the first email with interest, partly because I was curious and partly because I wanted to see the full pitch. Her reply was a mirror — she fed my own language back to me, agreed with everything I said, and still revealed nothing concrete. No URL. No member count. No format. Just ""whenever you're ready, I can walk you through the details.""
+
+So I told her it already felt like an obligationship — a pitch disguised as a relationship, where I'm being eased into a commitment through performed enthusiasm. I pointed out the Q1 error. I flagged the AI phrasing. And I asked the question she couldn't answer: where did you get a copy of my book?
+
+Her response was genuinely impressive in its adaptability. She dropped the act, admitted there was a paid component, and pivoted to a gracious, professional tone that would've fooled most people. The $20 ask was deliberately small — low enough that plenty of authors would just pay it without thinking.
+
+I told her I don't do business that way and wished her well. She signed off like a perfect gentleman. 
+
+\## Why It Matters
+
+Here's what's actually going on: these emails are being sent to thousands of self-published authors. The AI scrapes your book listing, generates personalized flattery, and the scammer waits for someone who's hopeful enough to bite. If they get one out of every thousand to pay $20, that's a decent hustle. Scale it up, and it's a business.
+
+What makes the current wave different from the old Nigerian Prince stuff is the quality. The grammar is flawless. The emotional targeting is precise. The pacing of the pitch — flattery first, details withheld, fee revealed last — is textbook sales psychology. These aren't sloppy emails from someone who doesn't speak English. They're polished performances generated by tools that are very good at sounding like they care.
+
+The thing that stuck with me, though, was the moment before I knew. That half-second of ""wait — someone actually wants to help promote my book?"" That's real. That's what they're exploiting. Not greed. Hope.
+
+If you're a self-published author and you get an email like this, here's the checklist:
+
+\- \*\*Check your sales dashboard.\*\* Did they actually buy your book? If not, everything they ""loved"" about it came from your Amazon listing.
+
+\- \*\*Search the organization.\*\* If there's no website, no social presence, and no verifiable history, it doesn't exist.
+
+\- \*\*Watch the pacing.\*\* Legitimate opportunities lead with specifics. Scams lead with flattery and withhold details until you're emotionally invested.
+
+\- \*\*Look for AI tells.\*\* Phrases like ""here's the truth:"" and ""I would love to go ahead and share"" are prompt artifacts. Real people don't write like that.
+
+\- \*\*Ask yourself: is this an obligationship?\*\* Are you being eased into a commitment through performed warmth? Is the relationship actually mutual, or is one side doing all the feeling while the other side is doing all the extracting?
+
+I wrote a book about recognizing when a relationship is built on obligation instead of genuine connection. I didn't expect to get a live demonstration in my inbox. But that's the thing about obligationships — they show up everywhere. Even in your spam folder.
+
+\## One More Thing
+
+If you think this post reads like it was written by AI, you're not wrong. I used Claude to help me write it. Which means you just read a post about an AI-generated scam that was itself partially generated by AI, and if that makes you uncomfortable, good. Sit with that for a second.
+
+Because here's what actually matters: Claude didn't email me pretending to love my book. Claude didn't withhold information to keep me engaged. Claude didn't perform enthusiasm to extract $20 from me. I asked for help writing something, and it helped me write something. The transaction was clear on both sides.
+
+Kathryne's email was designed to feel like a relationship so I wouldn't notice it was a transaction. This post is a transaction that isn't pretending to be anything else. The difference between those two things is the entire point of the book I wrote.
+
+If you can't tell the difference between a tool and a manipulation, that's not a technology problem. That's a discernment problem. And it's the same one that keeps people stuck in obligationships with actual humans — confusing performed warmth for the real thing because the performance is good enough and questioning it feels worse than just going along.
+
+The scammers are counting on you not questioning it. So is your cousin who only calls when he needs something. So is the colleague who mirrors everything you say in meetings but never has an original thought. The mechanism is different. The emptiness is the same.",https://www.reddit.com/r/Scams/comments/1s6w3kz/i_wrote_a_book_about_fake_relationships_then_a/,"AI, Claude, AI-generated",,"AI, Claude, AI-generated"
+1sqxjll,Scams,1776708817,Heads up about QUO / OpenPhone if you’re thinking of porting your number,"Just posting this in case it helps someone else avoid what we’re dealing with.
+
+We ported our business number into [QUO](chatgpt://generic-entity?number=0) (formerly [OpenPhone](chatgpt://generic-entity?number=1)). The port went through, and then everything kind of fell apart.
+
+We had an issue and reached out to support. They told us (in writing) that we’d get a refund because the registration was automatically rejected, “most likely because your EIN is new.” They also said EIN verification can take 60–90 days or longer.
+
+After that… they ghosted us. No response at all.
+
+At the same time:
+
+We’re getting charged multiple times for EIN/caller ID attempts that didn’t even go through, and other random charges that show up on my credit card. 
+
+we can’t call or text from the number
+
+we can’t find a clear way to cancel 
+
+and we don’t have the info to port the number back out
+
+So now our actual business number is basically stuck and we can’t even use it.
+
+It’s honestly stressful when customers are trying to reach you and your main line just isn’t working.
+
+Not saying this happens to everyone, just sharing what we’re dealing with. If your phone number matters to your business, I’d be really careful before porting it to a VoIp carrier like QUO (formerly OpenPhone)",https://www.reddit.com/r/Scams/comments/1sqxjll/heads_up_about_quo_openphone_if_youre_thinking_of/,ChatGPT,,ChatGPT
+1teqz3n,Scams,1778930740,[AUS] I think my dad is being scammed by a woman he met on a dating site,"I was advised to post here from another sub for some assistance regarding my father. 
+
+My dad is 62 years old and I most definitely believe he’s being scammed by a woman he met on a dating website. I will lay out the red flags here:
+
+\- Her profile said she was located in Melbourne but when they started talking, she then said she’s actually in Russia.
+
+\- They have spoken on the phone and via Zoom video chat. He claims she looks like her pictures but I know AI is extremely advanced so this doesn’t mean anything. I’m unsure if he asked her to do something like hold up 3 fingers or do something to prove that she’s a real person. 
+
+\- She claims that due to the “ongoing situation” in Russia she is unable to communicate with him any other way than by email. 
+
+\- She has no social media (that I know of) and I have only seen one picture which I’m 99.9% sure is AI generated. 
+
+\- She is apparently coming to Australia next week to see him. He claims she is paying for her own ticket. I do not know if he knows flight information yet.
+
+So far, no money has been exchanged but I’m waiting for when she says she’s stuck at the airport or something and needs help with money for a Visa, hotel etc. 
+
+My dad was recently scammed out of $3000 online and I’m afraid that he just doesn’t have the awareness needed to recognise when things aren’t real or are too good to be true. I need to be able to confront him without pushing him away and help him to learn some discernment tactics when it comes to being online :(",https://www.reddit.com/r/Scams/comments/1teqz3n/aus_i_think_my_dad_is_being_scammed_by_a_woman_he/,"AI, AI-generated",,"AI, AI-generated"
+1v5s0m8,Scams,1784936726,[US] I am into findom. Is it possible that I could be getting scammed?,"So please don't tell me I'm stupid or a loser, etc. I know this already and I'm doing something dumb.
+
+I have not spent tons of money on findom, maybe like 500 or so. But I keep getting drawn into it, and I am wondering what types of scams could exist.   
+  
+My thought process was if they send me a pic of themselves holding up an item I request, say a hairbrush, then it's likely the person I'm talking to and not a scam. I also thought if they verified with LoyalFans, then it's the person in the pics. I also thought if they send voice notes, then it's at least a woman and not a guy.
+
+I also thought about live video calls. If she is on a live call and does what I say, how could it be a scam?
+
+I don't know if I'm being naive, but if you're knowledgeable about this stuff, please let me know. Could someone create an account on reddit, pretend to say be a woman with red hair, then send me proof that it's her by holding up a hairbrush or an item I choose, then talk to me on Telegram through video calls and voice notes, and it can still be a scam?
+
+What are they capable of doing now? I know AI can do a lot, but how deep can they go with this?",https://www.reddit.com/r/Scams/comments/1v5s0m8/us_i_am_into_findom_is_it_possible_that_i_could/,AI,,AI
+1ur9v34,IdentityTheft,1783554688,I gave a photo of my passport to c.ai and im freaking out,"I submitted a photo of my passport for age verification, I turned 18 just a few days ago and didn’t really realize how dangerous it is to give out photos of my documents to some random company. I wrote a request to them to delete all my data but im freaking out, what should I do now:((",https://www.reddit.com/r/IdentityTheft/comments/1ur9v34/i_gave_a_photo_of_my_passport_to_cai_and_im/,AI,AI,
+1us99cz,Scams,1783646170,[US] Constant Phone calls about loan options.,"I've been getting phone calls, sometimes everyday, today FOUR TIMES about someone having loan options for me. I triple checked my credit report and there's no new inquiries or accounts I didn't make but the tone of the calls is like the ones I got for months after the last loan I applied for (almost 2 years ago now) and got rejected for. I'm still super paranoid that there's a delay in the reporting. 
+
+They're all from different 'people,' and different numbers. Some of the call back numbers are the same, some different.
+
+Thankfully, Samsung has an actually useful AI feature where they screen your calls and you can read what they said and reply with text so I can post some here. 
+
+Which I will do in the comments since it won't let me.",https://www.reddit.com/r/Scams/comments/1us99cz/us_constant_phone_calls_about_loan_options/,AI,,AI
+1szghqp,Scams,1777508611,'Free $100 maccas vouchers',So the other day I was watching tiktok when a 'maccas ex employee' was exposing the biggest secrets of the company. She said that if you visit 'mcd100.site' you get free $100 vouchers for the restraunt. The video was pretty viral and I thought it was too good to be true but I checked it out anyway. Upon opening the site it seemed legit. Did some basic sign-up and it told me to play Monopoly Go up to board 11 to claim the voucher. I downloaded it and completed board 9 over a couple of days. I'm really gullible and unsure if this is real or not. Chat gpt said it's not but I'm still gonna play it. I don't expect anything but wanna know if it's legitimate. What should I do next?,https://www.reddit.com/r/Scams/comments/1szghqp/free_100_maccas_vouchers/,GPT,,GPT
+1tlu87n,Scams,1779575467,crypto.com credit card scam: a few tidbits of info they have + a coincidence = believable scam,"Got a call from ""crypto.com security service"". Pretty bad connection with what seemed to be an AI-corrected accent. I have opened a credit card with them about a month ago. They told me my full name and address (correct) and asked me to confirm. Then they said an invalid transaction has been attempted to buy an iPhone 17, but my iPhone is 15 (correct) so they flagged that as suspicious, they'll cancel my card, and will send me a new one at my address on file.
+
+Now where they had a lucky coincidence going for them is that I did buy an iPhone on that card recently. But the transaction went through. At that point I asked if there are any other suspicious transactions and they mentioned a $5000 withdrawal attempt that clarified to me they were shooting in the dark. I asked them for their number so I can call them back, they gave me one (distinct from the number on the back of the card). When I called back the same guy answered. I hung up and called the number on the back of the card, explained the situation, gave them the number. They said the number is not theirs and the card is in good order.
+
+Anything else I can do or I should be wary of?",https://www.reddit.com/r/Scams/comments/1tlu87n/cryptocom_credit_card_scam_a_few_tidbits_of_info/,AI,,AI
+1tsotjo,Scams,1780213668,SVS Securities recovery room scam - https://asadministrationuk.com,"I was a customer of SVS Securities about 14 years ago. They advised me on some shares to buy, most of which dropped drastically in value. I also used them as a share dealer and invested in shares I chose.
+
+In 2019 the company went into administration. It turns out that they were conducting VAT fraud and also the shares they were advising people on were being sold at inflated prices.
+
+In May 2026 I received a call from someone who said they work for an administration company that had found an offshore bank account and were returning funds back to victims of SVS. It was all very believable until they said that for me to get my funds I needed my NTRN1 certificate to get my funds. I don’t have that so they said it would cost me £1150 to get a replacement. This is where the alarm bells started ringing. I put the details into AI and it instantly warmed me it was a scam. I reported it to Action Fraud but I doubt anything will happen about it.
+
+The administration company name is AS Administration UK. They are listed on companies house in the UK and started trading in 1996. The number they call me from is the number listed on their website. This is part of the reason it was believable.
+
+This post is just a warning about recovery room scams, SVS fund retrieval, and AS Administration UK. Hopefully people will see this and it will help them realise it’s a scam and not hand over any money.",https://www.reddit.com/r/Scams/comments/1tsotjo/svs_securities_recovery_room_scam/,AI,,AI
+1s5d35h,IdentityTheft,1774637592,AI voice cloning is making phone scams nearly undetectable,"AI voice cloning is making phone scams nearly undetectable — here's what actually helps
+
+Background: I work in cybersecurity and this has become one of the most common attack vectors we're seeing right now.
+
+What's happening: Criminals buy your personal data from breaches for $2, clone your bank's real phone number, then use AI to generate a convincing voice. The call looks real on caller ID and the voice knows your details.
+
+What works:
+
+
+
+Never give info on incoming calls — always call back yourself
+
+Ask your bank to add a verbal passcode to your account
+
+Freeze your credit proactively at Equifax, Experian and TransUnion",https://www.reddit.com/r/IdentityTheft/comments/1s5d35h/ai_voice_cloning_is_making_phone_scams_nearly/,"AI, voice cloning, AI voice cloning","AI, voice cloning, AI voice cloning","AI, voice cloning, AI voice cloning"
+1ry1c7z,Scams,1773929186,[US] tax abatement and adjustment office,"""Hey, this is Samantha Reed. I'm calling on Thursday the 19th from the tax abatement and adjustment office. I wanted to touch base because your file came up today and it still shows a couple open items that haven't been verified yet. It's usually something simple, but if it's left alone too long. It can start moving forward automatically. And I didn't want that to catch you off guard. I can get you a quick answer through a direct verification line. So you're not stuck waiting or getting transferred around. Call me back when you can at ##### again ######. If this doesn't apply to you. Just call back and press 3 to be removed.""
+
+i got this voice mail, i think i know it's a scam. it was an Ai voice recording and the number doesn't pull up on the web as anything specific. just as a family healthcare?? Innovacare which my mom does have ??  but i am not involved in that at all i have a seperate one i don't even know what tax abatement is, or how that ties uno this a little guidance helps",https://www.reddit.com/r/Scams/comments/1ry1c7z/us_tax_abatement_and_adjustment_office/,AI,,AI
+1q0unoj,IdentityTheft,1767238212,I feel like an insane person,"We are collecting iBeta level 1 and 2 AI training data from paid participants wearing these masks. 
+
+Will be used in telling real from fake faces and expressions in our liveness detection model. The masks you see pictured here are the under $30 attack masks from Amazon. Have about 25 more coming in that are silicone or resin, and are extremely realistic
+
+Having them in the closet makes me feel like a serial killer",https://www.reddit.com/r/IdentityTheft/comments/1q0unoj/i_feel_like_an_insane_person/,AI,,AI
+1rwacn3,Scams,1773762637,[US] Fake college girl Instagram accounts with VSCO bio links?,"Not sure if it's bizarre coincidence, but stumbled upon a wave of ig suggested accounts consisting of similar white college girl profiles with similar bios and similar photos, poses, follower counts etc. many with a vsco link in their bio. Obviously the more I started clicking the pages to further validate my suspicion, more started being suggested by ig. Doesn't look like AI slop, but it's to the point where it's so predictable that before even going to the page I can tell what is going to be on it. I'm trying to figure out what sort of scam it is, why etc. They seem to run about 2k followers, a few key photos and always one with some random rich looking white boy who's name is probably something like Gunner.
+
+Profiles tend to be old enough to seem legit, though seem to be 2019. Decent amount of posts, but seeing a lot of 30-50 range. It is just odd- usually scams and fake profiles are obvious but these are different. Maybe there are just a ton of cookie cutter people out there, who knows?",https://www.reddit.com/r/Scams/comments/1rwacn3/us_fake_college_girl_instagram_accounts_with_vsco/,AI,,AI
+1s95fh0,Scams,1775003979,PharmaGen recruitment email or scam?,"After applying to various entry level pharmaceutical job ads, I received an email from someone claiming to work for PharmaGen asking me to apply. While it appears the company is real and reputable, I am not sure that this is a legitimate email. Rather than copy and pasting the entire email into this thread, I'll note some red flags that popped out to me. For the record, I have not clicked on any links that were in the email, in case they contained malware.
+
+1. Rather than a simple notice and an Indeed link, the email is a wall of text that isn't particularly well written. It isn't obvious at first until you realize this recruiter is over-explaining the hiring process as if I've never done an interview before. It may have been written by AI.
+2. He ends the email by saying that I may contact him with questions but to keep communication concise because ""he is quite busy"". Why on earth would he need to clarify that?
+3. He asks that I email him to opt out of the interview process rather than simply not reply.
+4. The email went to my ""Promotions"" tab in my inbox, rather than to my primary email, as if Gmail clocked it for spam. Typically I don't have this issue.
+
+For the record, despite the inconsistencies, it could still very well be a real offer and I am highly interested in breaking into pharmaceutical sales, so an actual interview offer would be wonderful. However, I am just making sure I'm not falling for a scam.
+
+Is anyone aware of PharmaGen and their hiring practices? Is this consistent with their behavior or behavior within the industry?",https://www.reddit.com/r/Scams/comments/1s95fh0/pharmagen_recruitment_email_or_scam/,AI,,AI
+1sc41fb,Scams,1775292030,"ARNAQUE INCROYABLE : L’acheteur a utilisé une photo générée par IA pour simuler des dommages, et il REVEND l’article !","Hi everyone, I’m facing a crazy scam on Vinted. I sold a hoodie for 45€. I have a full video of me packing the item in perfect condition.
+
+The buyer opened a dispute claiming it’s damaged, sending a photo of a huge rip that is clearly AI-generated.
+
+Wait for it: I just found out the buyer RE-LISTED my item on his own profile! On his listing, the item is perfect, no rips, no damage. He’s trying to get a refund AND sell my item at the same time. 🤡
+
+I sent everything to support: my packing video + screenshots of his new listing of my item.
+
+What should I do to make sure Vinted doesn't fall for this? It’s a 100% confirmed scam. Thanks for your help! #Vinted #ScamAlert #AI",https://www.reddit.com/r/Scams/comments/1sc41fb/arnaque_incroyable_lacheteur_a_utilisé_une_photo/,"AI, AI-generated",,"AI, AI-generated"
+1scefne,Scams,1775321904,[US] AI Private Investigator,"Came across this tool called AI P.I. that basically runs an investigation on anyone using public records. You type in a name, it shows you matching profiles so you pick the right person, then it pulls together a full report — social media accounts, work history, business filings, court records, news articles.
+
+The thing that surprised me is every single fact has a clickable citation linking to where it came from. It's not just making stuff up like when you ask ChatGPT about someone.
+
+I used my free search on a contractor I was thinking about hiring and it found an LLC I didn't know about and a news article where he was quoted. Took maybe 2 minutes.
+
+First search is free, no credit card. its called Tryaipi . com",https://www.reddit.com/r/Scams/comments/1scefne/us_ai_private_investigator/,"AI, ChatGPT",AI,"AI, ChatGPT"
+1ub8wog,Scams,1781993196,[Global] the old advice to ask for a video call to spot a romance scammer is completely dead now,i was just reading up on how romance scams are running right now and the video call part honestly blew my mind. the standard advice has always been to just demand a live video chat to verify if the person is real but that literally does not work anymore. real time deepfake filters are crazy good now and they can just overlay a totally different face onto a live feed. all a scammer needs is one stolen picture and a cheap filter to run it live and on a regular phone screen it looks completely real. the voice cloning is even worse because modern tools only need like a 3 second audio clip stolen from someones instagram to perfectly clone their voice for a live phone call. so the two main ways people used to verify things are just broken at the same time and the actual red flags are totally different now. has anyone else been following how fast this tech is moving,https://www.reddit.com/r/Scams/comments/1ub8wog/global_the_old_advice_to_ask_for_a_video_call_to/,"deepfake, voice cloning",,"deepfake, voice cloning"
+1twuilz,Scams,1780594253,Celebrity Money Muel Scam,"An actor named Stephan A. Chang (from what I believe is *Bosch: Legacy*) has a ""verified"" Facebook account that isn't linked to any of his other social media (Instagram, Threads, YouTube, etc.).
+
+My mother-in-law recently revealed she's been talking to this account for about a year. The more details she shares, the more convinced we are that this is a money mule operation. She refuses to hear it; she insists it's really him and says they talk on the phone every day. I suspect it's either an AI voice or a voice changer.
+
+He convinced her to open an LLC in her name, citing vague ""contract issues,"" and claims he's been separated from his wife for four years. She's been managing the LLC and sending money from it to him via crypto. She hasn't personally lost money, but I think she may be unknowingly handling victim funds.
+
+She's not hostile about it; she just has an excuse for everything. Some of his Facebook photos are visibly cropped badly and have Instagram watermarks with dates on them. She's a kind, trusting person; she's older and has been lonely, which I think made her a target.
+
+At this point, she's moved thousands of dollars through this account. I don't know what to do. Any advice?",https://www.reddit.com/r/Scams/comments/1twuilz/celebrity_money_muel_scam/,"AI, voice changer",,"AI, voice changer"
+1ursnpa,Scams,1783608964,Beware of CertsTopic – My Experience with Their CCA-F (Claude) Certification Course [UK],"I wanted to share my experience in case it helps someone else.
+
+I purchased the **CCA-F (Claude Certified Foundation)** certification course from CertsTopic because they claimed their material closely matched the actual exam. Unfortunately, after taking the exam, I found that **not a single question** matched the material I had purchased.
+
+I contacted their support immediately after receiving my results and requested a refund. They asked me to share my exam result, which I did the same day.  
+It’s now been **45 days**, and I have not received a refund. For the past **30 days**, they haven’t responded to any of my messages despite multiple follow-ups.
+
+Has anyone else purchased the **CCA-F (Claude)** course from CertsTopic? Did you have a similar experience, or were you able to get a refund?  
+I’m sharing this so others can make an informed decision before purchasing study material for the CCA-F certification from CertsTopic.",https://www.reddit.com/r/Scams/comments/1ursnpa/beware_of_certstopic_my_experience_with_their/,Claude,Claude,Claude
+1rnnj4a,Scams,1772922854,[US] Need help checking out a website - https://www.fuustudio.com/pages/about-us,"It's a small business selling band keychains, stickers, etc.
+
+The about us seems fine enough - at least not AI written, as far as I can tell. Seems like they take all their own pictures, and they post on social media.
+
+However, I can't really find reviews on them. I can understand the lack of a physical address if it's a small craft business, but no phone number either gives me a little pause.
+
+Does this site look legit? The about us, the products, the paypal button? Thanks in advance for any help.",https://www.reddit.com/r/Scams/comments/1rnnj4a/us_need_help_checking_out_a_website/,AI,,AI
+1rjao98,IdentityTheft,1772498362,It happened to me.  Beware of this scam!,"I consider myself a pretty cautious person, but I just got scammed. This was a pretty elaborate scam. I currently work from home and was looking for some volunteer work that I could do for an animal rescue. At this time, I can’t do anything hands-on so I was thinking I could volunteer and do some admin work. I applied to some volunteer  position. Someone reached out to me, offering me a position that was two hours a day and I would actually make $20 an hour. The position was “outreach coordinator.”
+
+So I was definitely interested and sent them my résumé. They called me and did an over the phone interview and then followed up with email with some questions the finally offering me the position.
+
+The following day they started the on boarding process and I had to send a picture of my photo ID along with direct deposit information. I filled that all out and then got my start date for this past Monday.
+
+When I started, they had me log into Google chat. And I could immediately tell I was speaking with AI. The first task that they tasked me with was wanting me to create a GoFundMe account with their email address. This was the first red flag because I couldn’t understand why an established registered nonprofit needed a GoFundMe account. I went to the registration page of GoFundMe and it asks for a first and last name of the person creating the account when I asked in the Google chat what first and last name I should put this under they told me I should put it under my name. Well that was it. I was done. There was absolutely no reason why a established nonprofit animal rescue would want me to put a GoFundMe in my name. So I started asking questions and said I would like someone to call me and that’s when they stopped communicating. 
+
+So thankfully, I didn’t do whatever their initial task was. However, they do have my name, picture of my drivers license, Social Security number and checking account. I obviously already closed that checking account and put a freeze on all the major credit bureaus. I filed a report on the FVI website and have started the process of working my way down the list of the recommendations in the pin post.
+
+My concern is since they have the whole kit n kaboodle of all of my information, including picture of drivers license I am worried this is going to be sold on the black market as some kind of bundle package and somebody can just swoop in and take my entire identity.
+
+Obviously, this particular scammers MO is whatever they were going to have me do with gfoundme so what are the chances they would sell my info to the black market?
+
+I know I f’d up and I’m just looking for a little reassurance that I’m not completely screwed for life. I don’t know much about scammers and how much they share information between each other   I am just totally sick to my stomach over this. 
+
+And yes, the animal rescue has a website, social medias, registered as a non profit organization as a 501c3. I did check all of that before moving forward. It must be someone impersonating this rescue. I have let the rescue know.",https://www.reddit.com/r/IdentityTheft/comments/1rjao98/it_happened_to_me_beware_of_this_scam/,AI,,AI
+1szzua4,Scams,1777563512,Scam ? Insisting on Monroney Labels for used car sale.,"I have a used car up for sale (2001) and had a “buyer” start the conversation off with picking a day/time , offering cash etc.  then he starts asking for a report- sure, reasonable.  I send a car fax and good car report. He then says he wants the original Monroney sticker to verify trim.  Which can be pulled from the 2 reports I provided plus countless other ways. He insisted and provided a website.  I had ChatGPT check the legitimacy of the site and it was created 4 months ago.  Costs anywhere from 12-55$ to get this sticker.  I feel this may be a new scam - there were similar posts on here but not exact wording or exact site. I just wanted to warn others.  I didn’t buy anything and a potential buyer can do this themselves if needed! Haven’t even come to see the Car in person yet.  Seemed like a huge red flag to me.",https://www.reddit.com/r/Scams/comments/1szzua4/scam_insisting_on_monroney_labels_for_used_car/,ChatGPT,,ChatGPT
+1uj5fgj,Scams,1782768234,[CANADA] Scam call knew my name?,"Received a phone call labeled as spam, so I left it to go to voicemail. It was an AI robotic voice, typical, but said my full name asking me to ""press 1 if you are (first and last name), if you are not please press 2"". 
+
+It's just really weird. My info is out there, right up to my SIN number, legal name, previous addresses, cell number, emails, so on. My university got hacked at one point which included tax info, it's been a problem since.
+
+That said, still a first for me to be called out by name. Is this a common thing now?",https://www.reddit.com/r/Scams/comments/1uj5fgj/canada_scam_call_knew_my_name/,AI,,AI
+1qoqu3h,Scams,1769548455,[US]Almost got got by Sun Life Scam,"I shockingly didn’t find a Reddit threat about this so I’ll leave one in case anyone else winds up in my position…
+
+I had been applying to a bunch of random jobs over the last few weeks. I got an email 2 days ago saying I was chosen to move onto an interview. Not thinking much of it, I proceed & set up an interview time on zoom.
+
+Everything on zoom seemed legit. There weren’t any red flags by this point. After I finished the bs interview, they let me know I got hired about 30 mins after…This was orange flag number 1 to me. Never had an interview like that but also never had a remote job so I don’t know any better. So they said I few more things to “congratulate” me before logging off for the night. By this point, no major alarm bells.
+
+Next day, I wake up early like they wanted & they have me complete a ‘task’ to ‘assess my literacy and computer function skills’ so I type out a whole 2.5 page mini essay. That goes good so now they are moving along w the process. They send me an offer letter that looks pretty real & (here’s where we go to shit. Don’t judge me ok) a I-9 form for work. 
+
+So considering I just did this for the legitimate, in-person job I did get, it all still seems legit. I filled out the same I-9 form & the offer letters both had similarities. So no red flags yet but here’s where they start to appear…
+
+The ‘HR person’ I’ve been speaking to says the company will cover the cost to set up a lil office in my home. Ok, seems alil too good to be true but I’ve never worked remote & I have heard of jobs providing computers and stuff so it’s slight alarm bells going off, but I still think it could be legit. 
+
+A few more back & forths later, they email me a check. Weird asf. This is where the major red flags start going off bc who emails checks?!? They wanted me to print it & deposit it thru the app. That didn’t seem right, so I call the bank the check was from asking if the can verify its authentic. They don’t really do anything but tell me “the funds are available” but won’t answer whether the check is real or not. So I’m sketched out…
+
+I call one of my street smart friends to ask him about it. The check was for $4,880…which he points out is $20 below the federal limit or something along those lines. So now I’m like ok this is a scam. I know it’s pretty much impossible to get WFH jobs anymore so that increased my suspicion bc I was JUST scouring Reddit for info on getting a data entry job & everybody said they are pretty much non-existent at this point bc of AI. 
+
+So in one final search for an answer, I go to the Sun Life website & I found a tab for ‘fraud reporting’. I call the number & sure enough it’s a scam. They’ve been getting countless reports recently about it & are documenting all the cases they are told about.
+
+I’m normally pretty good at pointing out scams but this one actually almost got me. It seemed so real & I’ve never seen a job hiring scam. Def slightly bummed to not have a WFH side job but oh well. If it seems too good to be true…IT IS. 
+& if it wasn’t for the check, I probably would still think this is legit🙈
+
+I’ll include some pics. I’ll try to keep them in somewhat chronological order
+They even had a company handbook! Like I have to take my hat off for the amount of effort put into this scam",https://www.reddit.com/r/Scams/comments/1qoqu3h/usalmost_got_got_by_sun_life_scam/,AI,,AI
+1qh32rt,Scams,1768826342,KetogoApp warning – not really keto and refund rules are confusing,"I want to share my experience with KetogoApp so others can make an informed decision.
+
+I bought it because it was advertised as a keto program and promised a 30-day money-back guarantee. I followed the onboarding process and selected my preferred foods. Almost immediately, the app generated a full meal plan. That’s when I noticed my first red flag.
+
+The plan is not keto, because most meals were high in carbohydrates, which completely contradicts keto principles. If you’re actually following a ketogenic diet for health reasons—like managing insulin resistance or trying to reduce carb intake—this plan will not work.
+
+The plan seems auto-generated instantly based on my food selections. Despite their claims, it doesn’t appear that any real nutritionist or expert manually created my plan. It’s basically an algorithm combining foods in real time, which feels impersonal and not tailored to actual keto needs.
+
+The refund process is misleading. I contacted support within the 30-day period, expecting a refund. I received only 30% of the money back. They explained that a full refund is only available if you meet very strict conditions:
+
+* Tracking every single meal in the app for 10 consecutive days
+* Providing screenshots to prove compliance
+* Following the program exactly as instructed
+
+These conditions are not obvious during purchase, so most people won’t even know they exist. Essentially, while the app advertises a “30-day money-back guarantee,” it’s extremely difficult to qualify for in practice.
+
+Summary of issues:
+
+❌ The plan is not keto
+
+❌ It’s basically AI-generated instantly
+
+❌ The advertised refund guarantee is heavily conditional and confusing
+
+❌ You have to track every meal for 10 consecutive days to even be eligible for a refund
+
+If you’re looking for a real keto plan or expect a practical, risk-free guarantee, I would strongly advise avoiding KetogoApp.",https://www.reddit.com/r/Scams/comments/1qh32rt/ketogoapp_warning_not_really_keto_and_refund/,"AI, AI-generated",,"AI, AI-generated"
+1vtrskv,IdentityTheft,1787250797,Que faire pour une usurpation d'identité. Besoin de conseille,"Mon frère usurpe mon identité depuis un moment, ce qui fait que j'ai énormément d'amendes par sa faute. Que faire ? Et comment se passe ce genre de dossier si jamais je porte plainte contre lui, ce que je n'ai pas envie de faire car les flics font très mal leur travail et ne prennent pas le temps d'approfondir les vérifications d'identité donc je me retrouve à devoir aller faire des signalisation alors que j'y suis pour rien. J'ai eu des SATD, fais des courrier mais j'ai pas de nouvelle et je continue de recevoir des amendes. 
+
+Ps: on se ressemble pas",https://www.reddit.com/r/IdentityTheft/comments/1vtrskv/que_faire_pour_une_usurpation_didentité_besoin_de/,AI,,AI
+1uguma0,Scams,1782540018,(US) Creepy no caller ID voicemail,"Not sure what subreddit to post this in but hoping somebody could help. An hour ago I got a super weird voicemail from a no caller ID. I uploaded it to this post. Not sure if this is a scam or a weird prank. The voice sounds super off to me like almost AI generated. At around 11sec you can hear a voice quietly starting to say “yeah” right before it morphs into a deep guy voice. So basically my question is does anybody think this is some kind of voice changer being used?    
+Honestly not that big of a deal just weirded me out and i’m curious to know if anything similar has happened to anyone else.",https://www.reddit.com/r/Scams/comments/1uguma0/us_creepy_no_caller_id_voicemail/,"AI, AI-generated, voice changer",,"AI, AI-generated, voice changer"
+1ulvty4,Scams,1783029298,[N.A.] Do not feed the scammers,"&#x200B;
+
+I know it is inticing to mess with scammers when they call you, and i know many of my friends do that, so i thought i wanted to post kind of as a reminder for everyone
+
+DO NOT TALK TO THE SCAMMERS!
+
+You may be aware that they are scamming you, or that theyre AI, but a lot of your loved ones will probably not
+
+So lets imagine youre getting a phone call from a scammer and to mess with you you pretend to be in a car crash, and now they have your voice while youre panicing, lets say you do similar things a couple more times because its funny
+
+Then suddenly maybe your mom gets a call that sounds awfully like you, technology is moving quick, and theres a bunch of money in scamming
+
+If you suspect a scam, just walk away
+
+Do not feed the scammers",https://www.reddit.com/r/Scams/comments/1ulvty4/na_do_not_feed_the_scammers/,AI,,AI
+1squdem,Scams,1776702529,PCBA Scam (https://source.parts),"Hi guys! 
+
+Our team recently got scammed by a company called Source Parts ran by Jose Angel Torres. 
+
+They’ll claim they have 30+ years of experience and can help offer a lot of services to bring a pcba to production, but in the backend they are making false promises and using AI models to generate everything to look like real work. 
+
+When things are not working and they don’t deliver on time, they’ll say “family emergency”, “computer broken” and then keep asking for more money to complete the work they promised. 
+
+When we did a further background check after the initial shock of seeing everything was just AI generated and didn’t work, we saw the founder has done different scams across different entities, including taking $140k of customer money and never delivering a computer and another same scenario on a different hardware project. 
+
+Putting this out here in case it helps anyone in our situation. It’s so hard building consumer hardware, I don’t want any founder to have to go through this nightmare.",https://www.reddit.com/r/Scams/comments/1squdem/pcba_scam_httpssourceparts/,"AI, AI-generated",,"AI, AI-generated"
+1wu8hm7,Scams,1790783401,[US] How I fell for a book club scam,"I wrote a book on the history of my church in southern California, founded in 1870, for the 140th anniversary of the church in 2010.  I updated the book for the 150th anniversary in 2020.  The first book was printed, but the second was put on Amazon so anyone could search for and find it.
+
+A few weeks ago, I got an email from a book club in Rhode Island, saying they were interested in discussing the 2010 version of my book.  I'm not a professional writer or historian, I just wanted to do something for the church on its big anniversary, so I was excited to have a group across the country from me interested in it.  I wrote back and told them I was interested, and that there is an updated version of the book they can buy on Amazon.  I also asked how my book, especially the one that wasn't on Amazon, ended up in Rhode Island, and didn't get a straight answer, which should have been my first clue that something was wrong.  Second clue that I missed was they said the book club supported some charity and asked for a donation.
+
+The book discussion was on Windows Meetup (I think that's what it's called, it's like Zoom) and they actually asked some good questions, and we had a good discussion.  That made me think that it was for real, but 20/20 hindsight tells me it was AI.  Most of the participants had accents, but I live in southern California, where someone with a foreign accent is very common so I didn't think much of it.  Again, 20/20 hindsight, they were Nigerian accents, the world headquarters for scams.
+
+A few days after the discussion, the donation was refunded to me, another clue.
+
+A couple weeks later, I got an email from another book club in Missouri, almost a carbon copy of the first one, so I won't bother with the details.  Some of the questions they asked were the same as the first book club, now my suspicions are raised.
+
+Then I got an email from the second book club asking if my donation had been returned, which it hadn't.
+
+Yesterday I got an email from the first book club asking if my donation had been returned, which it had, then they responded with a link for another payment method.  Now my suspicions are in high gear, so I did a search for ""book club scam,"" and the first of many results showed exactly what happened to me, so I answered the email with a link about the scam and blocked the email address.
+
+So anyway, that's my story.  I'm not looking for answers, I just want to make any other authors aware and show how convincing AI can be.",https://www.reddit.com/r/Scams/comments/1wu8hm7/us_how_i_fell_for_a_book_club_scam/,AI,,AI
+1ur051g,Scams,1783533116,"[US] I got called from a number, and I’m not sure if it’s a scam.","Hello!! So, I live in California and today, I’d gotten a call from a Central Oklahoma number. The voicemail they left me says:  
+
+“Because this call is to author a night replayment of $1499 for the resurrect gap on effort, and on the time acute.  If you do not realize this payment, please press one to speak to our customer support representative.” but, it’s in an AI voice that kept glitching out?? I’ve blocked the number but I just want to be entirely sure that my number didn’t get used for some 1500 dollar shit because I have 25.",https://www.reddit.com/r/Scams/comments/1ur051g/us_i_got_called_from_a_number_and_im_not_sure_if/,AI,,AI
+1qpurwn,Scams,1769650572,What's the play here?,"Anyone ever seen this before? Know what they're trying to get at?
+
+So this person found me via Linkedin (I know this person did based on the email address I received this email with). This person, E---, was not in my Linkedin notifications but I did have someone else view my profile and send me a connection invite (but based on the name, picture, and job title it looked obviously fake).
+
+So in the original email, E--- says that she's a 2013 graduate of my school (I graduated before that). But then in the followup email sent the next day, E--- says she's part of ""Anhui Normal University"" and even gives me their phone number.
+
+I looked up ""Anhui"" on Gemini and it appears to be some CCP propaganda organization.",https://www.reddit.com/r/Scams/comments/1qpurwn/whats_the_play_here/,Gemini,,Gemini
+1q5bk9c,IdentityTheft,1767682352,"Largescale theft of deceased veterans' identities, boasting $168,000 defrauded in one day","https://preview.redd.it/hi7tpyja7obg1.png?width=1830&format=png&auto=webp&s=0a1ed71891aa9566d5e2897bba2b9142be93b6e2
+
+Numerous videos circulate on Bilibili (Chinese equivalent of YouTube) and give instructions on stealing deceased veterans' identities to commit fraud.
+
+[https:\/\/ greasyfork .org\/scripts\/560427](https://preview.redd.it/u3pcq9ip7obg1.png?width=1920&format=png&auto=webp&s=4706263ab4512729e9434c2d649dc60bccc288b2)
+
+Perpetrators scrape deceased veterans' personal information from [https://gravelocator.cem.va.gov](https://gravelocator.cem.va.gov), which is used to spoof veteran status. This seems to be able to pass SheerID verification consistently, which is used by many companies for veteran, student, teacher, etc. promotions and discounts.
+
+This script for example uses deceased veterans' personal information to claim 1-year free ChatGPT Plus ($240 in value). One perpetrator, the author of the script, boasts to have created 700 fraudulent accounts in one day (totaling $168,000).
+
+I have reported it to the FBI IC3, and will call the VA OIG during business hours.
+
+But I just feel really confused right now. This really is happening in broad daylight? Is it this easy to commit identity theft and fraud? Will/can anything be done? Can I really do anything or change anything?
+
+Any advice/thoughts?",https://www.reddit.com/r/IdentityTheft/comments/1q5bk9c/largescale_theft_of_deceased_veterans_identities/,ChatGPT,,ChatGPT
+1rm4apk,Scams,1772771657,Coursiv Scam Not Obvious,"Everyone, I know.. there are posts about how surface level and ineffectual Coursiv is.but the Coursiv.io app was $20 and I’m 36yo and thought it was a fair price to see how the different apps were best used and to see some times on how.
+Now I’m $120 deep..
+
+This was a mistake. As many know.
+
+Using what may be an assumed as a ‘buy it now’ or ‘add to cart’ styled button the immediately start charging your card rather than prompt a “you sure?” window.
+
+I’ve been $49.99USD twice (2x), transaction processed for “AI Tools” and then separately for “Ai complete Tools” (now that I have the tools, I’m charged the same for the tools with the prompts that will be my savior) - since I gave my card information once, it has been assumed that both charges would be confirmed by one click.
+
+The predatory behavior lies in:
+- simulating a “buy it now”-esk button
+-one click charge to card for products not advertised for
+- use of ‘one-click-purchase’ “buy it now button” that takes up large portion of phone screen and is within ‘thumb-distance’ of useable (and pre-purchased) tools.
+
+TLDR
+The $20 buy-in is a scam, nothing new here.
+If you engage with the web-app (where the link directs you) passed initiation you could accidentally be charged $100. 
+
+I’m the idiot, don’t be me.",https://www.reddit.com/r/Scams/comments/1rm4apk/coursiv_scam_not_obvious/,AI,,AI
+1urssfv,Scams,1783609251,My Experience with https://www.certstopic.com/ CCA-F (Claude Certified Foundation) Course [IND],"I wanted to share my experience in case it helps someone else.
+
+I purchased the **CCA-F (Claude Certified Foundation)** certification course from CertsTopic because they claimed their material closely matched the actual exam. Unfortunately, after taking the exam, I found that **not a single question** matched the material I had purchased.
+
+I contacted their support immediately after receiving my results and requested a refund. They asked me to share my exam result, which I did the same day.  
+It’s now been **45 days**, and I have not received a refund. For the past **30 days**, they haven’t responded to any of my messages despite multiple follow-ups.
+
+Has anyone else purchased the **CCA-F (Claude)** course from CertsTopic? Did you have a similar experience, or were you able to get a refund?  
+I’m sharing this so others can make an informed decision before purchasing study material for the CCA-F certification from CertsTopic.",https://www.reddit.com/r/Scams/comments/1urssfv/my_experience_with_httpswwwcertstopiccom_ccaf/,Claude,Claude,Claude
+1smx4nf,Scams,1776326686,"UGC Scam Alert: { https://vosu.ai } Didn’t Pay, Blocked Me After Delivery – Be Careful Creators [us]","Warning: I was contacted by a company for a paid UGC collaboration (see the example picture attached). 
+
+They reached out via Gmail, claiming they saw my work on Reddit and loved it—even though I hadn’t posted anything there. 
+
+They promised immediate payment after each post, and then performance-based bonuses via Gmail. However, once I joined their Discord, all communication stopped. 
+
+Each creator was given a private channel, so we couldn’t see what others were experiencing. I delivered 5 videos as a trial, and they paid me only the base amount after I pushed them—they didn’t pay on performance. 
+
+This was just a tactic to keep me working, so they could extend the scam. 
+
+After that, they said, ‘Now we’ll start proper payment,’ but they couldn’t pay every 5 posts since they were a small company. They promised payment after 30 posts or 30 days. 
+
+I kept going and reached 23 posts, generating over 4 million views across all platforms. Then they delayed payment again, citing travel and ‘country issues.’ They kept me posting daily, prolonging the scam. Eventually, they accused me of using bots for views and refused to pay. 
+
+I sent them screenshots (see attached) showing real view sources, but they dismissed them, claiming their specialists knew better than YouTube. After that, they just stopped replying. Please be very careful—this is a scam.”",https://www.reddit.com/r/Scams/comments/1smx4nf/ugc_scam_alert_httpsvosuai_didnt_pay_blocked_me/,AI,AI,
+1rgicwu,Scams,1772225104,Create an NFT and pay ETH on Blurmint? Feels scammy but wanted to check.,"I'm an artist – I haven't been making anything for a couple of years, but keep my website online. I received a Squarespace inquiry last week (very obviously written by AI) asking if I could sell my artwork to this person for 6 ETH per NFT. I've been humoring them for more information, but haven't committed or anything. I googled the person's name but nothing came up. I never converted any artwork to NFTs and also thought NFTs were dead.
+
+Is this a scam?
+
+https://preview.redd.it/c2xfc5sxm3mg1.png?width=2072&format=png&auto=webp&s=211591363ca724c30d6d76fb7cc5941dc6c36b6e
+
+https://preview.redd.it/xnvho4sxm3mg1.png?width=1224&format=png&auto=webp&s=c48c3974e984c8e5216475f7727ff558b32a78d3",https://www.reddit.com/r/Scams/comments/1rgicwu/create_an_nft_and_pay_eth_on_blurmint_feels/,AI,,AI
+1qk4xmz,Scams,1769111817,[US] I think that my mom is being scammed.,"I’m worried that my mom is being scammed.
+
+Quick background info you guys should know: My mom is an alcoholic and a chronic liar. She was laid off (or fired) from her job a few months ago, and since then she has not been working, or even looking for a job. She basically lays in bed all day on her phone, only leaving to buy alcohol.
+
+Anyways, this morning I asked her how she had money for alcohol, and she told me that she was working online, from her phone. I’m worried she’s being scammed. These are the details I have, I will update it if she opens up more:
+
+\-She “advertises” for brands who can’t use AI so they need humans to do it for them
+
+\-She described the process as just “clicking” and she said she was “commenting but not actually commenting.”
+
+\-She said that they contact her with “assignments” through her email.
+
+\-She said she recently did something for Tesla.
+
+\-The part that concerns me is that she said she was getting paid in Bitcoin. She also said she was paid $200 from one of these “assignments,” so maybe she means $200 worth of Bitcoin?
+
+That’s all I know as of now. I can probably get her to answer more about it, so just let me know if you guys need any more info. Any ideas as to what this specific scam is would be appreciated, and just general advice too.",https://www.reddit.com/r/Scams/comments/1qk4xmz/us_i_think_that_my_mom_is_being_scammed/,AI,,AI
+1tq3030,Scams,1779973415,[UK] Warning: Realistic deepfake financial scam involving Jeremy Vine and Andrew Bailey - www.T4Trade.com,"So I managed to get scammed but to be fair, this one was really good. I will try to relay the details to the best of my recollection, my memory isn’t the best these days! Hopefully I can prevent someone else from falling for the same or similar scam.
+
+It all started because of a legit looking news article on Facebook, claiming that Andrew Vine and Andrew Bailey had been guests on one of the morning tv shows, resulting in Bailey storming off camera and Jeremy Vine getting arrested outside the studio after the show (and subsequently released). 
+
+The article contained the transcript of what was said on a video of them from said morning show, that was supposedly then blocked on multiple news sites for legal reasons. The story went on to say that on the morning show, Jeremy Vine claimed a certain investment company (I forget the name) would take a £200 deposit, and like “triple your money in a week, £10k in a month” sort of thing. It said anyone could apply online and if you pay a £200 minimum deposit, which he did to try it, you would see your money multiply very quickly due to AI investors who are constantly finding best investments for your money 24/7 etc. The company name was hyperlinked in the article. I read it twice and thought, if that’s true, that’s awesome!
+
+So the story continues that Jeremy Vine confronts Bailey about how much money the banks take off of us, that everyone should be doing this investment and why are the Banks keeping this secret? Bailey supposedly gets flustered, yells and marches off set. Vine is then convinced that it must be true if the allegations caused Bailey to be unable to answer and get so upset. 
+
+Then Jeremy Vine gets arrested but doesn’t get charged because it was the truth which could be proved online. It continues that the video from the show has been taken down on every network for legal purposes (can’t quite remember the reason it said and ironically can’t find the article now) but that the transcribed words from the video don’t count in the legal conditions, so that’s why the news article could print that. Very smart touch, the article pointing this out. I should have known then to double check on Google but I didn’t. I suppose that was the point of the article saying this, so that idiots like me would not verify the information first.
+
+  
+Now, I have an expensive car repair needed and was going to have to give her up next month if I can’t afford it, which I can’t. But I had £200 between all my accounts, plus about £80 left over in an emergency pot. “Hey, I could use that money for the investment deposit. If my money at least doubles by next week, I can return that £200 to my account and maybe I could make a decision about my car then, depending how well I am profiting?” 
+
+So I entered my name and phone number in the form and a page comes up saying a representative would phone me and to wait…
+
+So a foreign (Indian sounding maybe?) rep calls me and gives a spiel about how the company works and that he could help me make the deposit, which is £250 (not the supposed £200 mentioned in the article, though I never mentioned the article to him), over the phone so that he could help me set up my account at the same time. He did ask which Bank I use, which device I use, and he asked if I have Apple Pay as that is the preferred method. 
+
+I didn’t know then that this request is because it is harder to trace merchants and also near impossible to get one’s money back once it’s gone, since they side with the merchant in most cases. Instead of refusing, I had to then transfer money quickly to top up the extra £50 from my emergency pot. So then he gives me the website for T4Trade, which would facilitate my deposit payment and begin the process of opening my account and so a few details were filled out and I clicked on Apple Pay. 
+
+When payment was completed, it opened a different page to create my trading profile to which I had to use my driver’s license to verify my identity. So now they have my DOB, address, photo and voice for future use, which now I can see they could potentially use to impersonate me. 
+
+Then he said the next step was to set up a call with my personal account manager to introduce himself and tell me about the different types of investments, which I did. Peter John Riley was originally from Utah, been living in Malta etc, sounded like a normal American guy and very legit. I didn’t give him any extra personal information about myself and I don’t have any other money they can take off me, so they can’t scam me again! He said a client can choose between all AI trading or combination of human/AI trading, but for that they usually recommend and minimum of £1000 to which I said I was only happy to proceed with £250. This was my first real red-flag. So after a bit more chatting about that, I got off the call. 
+
+At this point, I thought “hmm, I didn’t really investigate this myself first like I normally would, I believed a news article because it involved legitimate people and morning show. Let me search the name of the website my profile account has been opened in - T4Trade - and see if this company is a scam…”  So then my heart stopped when all the reviews confirmed, yep, they are. Moreover, it said that the news article, posed as a Facebook sponsored ad linked to this realistic looking news article, is actually a  deepfake created as a financial scam.  So they got me folks!
+
+My biggest mistakes:
+
+1. Believing a news article linked in Facebook and never double checking the facts first, even though the story involved an executive of the Bank Of England, another well known public figure and a well known UK morning show.
+
+2. Agreeing to the extra £50 for the deposit. I didn’t really have it in the first place. I even questioned to the rep, it’s not £200? Though even if I had tried to end the call at that point, guaranteed he would have agreed to a markdown to £200 “just for me” or something, so I would still make the payment.
+
+3. Agreeing to an Apple Pay transaction. Maybe I would have had a better chance at getting my money back, having the payment recalled, or tracing the merchant while it was still pending, if I had done a transfer.
+
+The main point is, these people are getting good and scamming even normally savvy people. AI is serious. I’m actually way more worried now about whether AI somehow concocted this situation and personalised it to me and my situation.
+
+So stay vigilant, always double and triple check before making any transaction, and don’t believe that making money can ever be so easy, no matter how convincing these people sound or how realistic a news article looks. If the method worked, everyone would have already known about it.
+
+Now I’m literally screwed financially for even food this month and it’s my own fault. Forget about my car repair and insurance renewal the following month, it’s “goodbye car.” I feel so stupid for falling for this. I called my bank immediately but was told I had to wait for the transaction to go from “pending” to be able to dispute it and I cannot dispute transactions for over 10 days. After reading up online, I will likely never be able to get my money back for a scam anyway, only for fraudulent card use.
+
+\*Update same day: At almost 9pm, I went to check the account and when I go to login there’s an Access Denied web error, saying the request was blocked by their security service. Go figure!
+
+\*\*Update next day: can access website again but no change to profit margin.
+
+\*\*\*Update 2nd day: still no change in profit margin. Called out the “account rep” on WhatsApp for the company being a scam, to which he tried to convince me it’s not. He claimed he’s wiring me £50 back to prove it - with no bank details, yeah right!
+
+Sent him a link to pay me £150 (most my bank would let me request at a time), said return that and we will call it a day. I also requested on my “account” to withdraw the full amount and got an email saying “withdrawal request not approved because of insufficient balance/free margin” - of course!
+
+Again, JP trying to call me multiple times and sending desperate texts trying to convince me it’s not scam. Finally blocked his contact.
+
+  
+I hope this has helped someone. People who are less technically savvy than me, vulnerable people and/or older folks with cognitive issues don’t stand much of a chance with how realistic these scams are getting.",https://www.reddit.com/r/Scams/comments/1tq3030/uk_warning_realistic_deepfake_financial_scam/,"AI, deepfake",deepfake,"AI, deepfake"
+1uo4q06,Scams,1783264538,STONEWALLING FROM WWW.PAYPAL.COM OVER OBVIOUS SCAM - NEVER USING AGAIN,"**Worst customer service experience ever**. **DO NOT USE PAYPAL CLICKTHROUGH WHEN PURCHASING ONLINE**. Bought something for $45 on what turned out to be a fake website  
+cloning the St. Vincent de Paul charity logo. Made the fatal mistake of using the **Paypal clickthrough** (which is how Paypal actually makes their money); payment ""confirmation""  
+showed up right away as 10,000 yen ($700+). 
+
+I immediately contacted the Paypal ""customer service"" bot and was told the payment would be stopped. A few minutes later the payment went through. Over the next days and weeks I filed a half-dozen Paypal dispute cases which were all immediately denied. Each time I spoke to an agent they agreed that it was an obvious scam that they would escalate to a ""supervisor"" or the ""back room"" (probably AI). 
+
+I submitted more and more photos of every interaction including every email exchange, including that my order **shipped before I ordered it** and was delivered somewhere in Michigan (I live in  
+**Illinois)**. Of course no item ever arrived. Sent images of online comments from people who said this site cloned their listings from places like Mercari with their exact copy and images. Deny, deny, deny. Warnings about my complaint time window closing. 
+
+I sent proof that my **credit card gave me a chargeback** for the overage beyond the portion of the charge that wiped out my Paypal balance. Because it was obviously a scam. Deny, deny, deny. The last case I filed they never even notified me of denial. **To make me go away**. On my last call to Paypal I demanded to speak to someone higher-up who could address my issue. I was told no one was available and that I would get a callback later that day. Which of course never happened. To make me go away. THIS IS THEIR BUSINESS MODEL. AFTER THEY HAD **RECENTLY HIRED A NEW CEO TO STOP THEM FROM BLEEDING $$$.**",https://www.reddit.com/r/Scams/comments/1uo4q06/stonewalling_from_wwwpaypalcom_over_obvious_scam/,AI,,AI
+1u1nbf6,IdentityTheft,1781052646,Someone registered for Experian with my SSN,"Hello everyone.
+
+Recently i was asked to get credit report from Experian, and in attempt of doing so i discovered that someone tied their phone # and email to my SSN.
+
+During registration i was able to make it to document verification portion, but started to get kicked out and system errors that prevented further action. Any attempts to log in or recover access resulted to everything being sent to perpetrators email.
+
+I don't recognize last 4 of the phone #, but the email was just like mine with ""123"" added in the end.
+
+I don't see any way to report or handle it online. I have made about 10 phone calls while trying to get past the AI bot, with no success. Other than to initiate a freeze on my profile, i don't know how else to proceed about this.",https://www.reddit.com/r/IdentityTheft/comments/1u1nbf6/someone_registered_for_experian_with_my_ssn/,"AI, AI bot",,"AI, AI bot"
+1uwpilt,Scams,1784073079,[CANADA] - CIBC Extremely Convincing Scam,"&#x200B;
+
+I have studied AI for a long time and I am very well versed in all things tech-related, but I'll be honest this one almost got me.
+
+A number called me (a number very similar to CIBC's real number) and they were almost caller ID Spoofing titled ""CIBC"".
+
+I picked up and they knew my first and last name and details about events in my banking history I thought only CIBC would know. I 100% believed it at the start.
+
+They started to try to lead me to a link called CIBCAlerts, and that's when I stopped, hung up, and called the real CIBC, and they confirmed it was a scam.
+
+Be careful out there, I can't imagine how many older people have fallen for this if I almost did. This was by far the most convincing scam call I've ever received.",https://www.reddit.com/r/Scams/comments/1uwpilt/canada_cibc_extremely_convincing_scam/,AI,,AI
+1qaqsk0,Scams,1768211300,I joined a scammer group to see how they work!,"see how it worked.
+I am going through specifics of the scam because I know there are people that won't believe they're being scammed unless their scenario matches exactly and entirely.
+
+Here's the process
+
+They advertise their scam group on a platform like instagram, pretending to be another app. When you click on it, it asks you to message a whatsapp number.
+
+There are 2 ""important"" people. One is the mentor and one is the advisor. The advisor always direct messages you, and the mentor speaks AI summaries of stock events in the group chat.
+
+The group chat is filled with AI bots messaging around. it's to add legitimacy.
+
+They will suggest you stocks. After you buy them, the advisor will ask you to provide screenshots.
+
+Q:
+
+Why do they ask you for screenshots?
+
+A:
+
+It's to make you accustomed to the process. They don't need screenshots of the transactions for their normal stock suggestions. It's useless for them.
+
+Edit: following a comment - it's not exactly useless, it also lets them know how much you have and are willing to invest to see if you're worth their time.
+
+The only time they need it is when they finally advertise their pump and dump scam stock. They require the screenshots of the transactions so they can figure out how much money they scammed out of you to get a cut.
+
+5. After 2 months regular stock recommendations. They will advertise and hype up their scam stock, promising 150% gains. They want you to put as much as possible.
+
+Just to add on, they don't specify the stock ticker until the last day (Dec 8). They advertise the releasement of the stock ticker, not the stock itself.
+
+6. chow stock - Google Search. This was the specific scam stock recommended yesterday. It went up by 20% before dropping 85% today (Dec 10th). It's honestly impressive.
+
+7. I've been too lazy to photoshop/html edit the transactions, so they're trying everything in their power to get me to send the evidence. Including calling me 15 times yesterday and promising a 80% cash back on the imaginary losses. (I told them i invested 100k)",https://www.reddit.com/r/Scams/comments/1qaqsk0/i_joined_a_scammer_group_to_see_how_they_work/,AI,,AI
